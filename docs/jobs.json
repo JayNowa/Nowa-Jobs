@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:09+00:00",
+ "updated": "2026-12-02T02:36+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -50,31 +50,6 @@
  },
  "jobs": [
   {
-   "id": "b3be84120da6",
-   "title": "Manager, Client Experience (HR Technology, HRIS/HCM)",
-   "company": "livingHR",
-   "url": "https://jobicy.com/jobs/156753-manager-client-experience-hr-technology-hris-hcm",
-   "source": "jobicy",
-   "role": "HRIS",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "score": 74,
-   "why": [
-    "part-time",
-    "remote-first",
-    "mission",
-    "adp",
-    "ukg",
-    "workday"
-   ],
-   "flags": [],
-   "snippet": "Position Details Location: Remote (FL, CO, IL, MA, NH, RI, ME, CT, GA, SC, NC, TX, TN) Type: Remote, Full-time Work Model: Remote-first (Work from Where it Makes Sense \u2013 WfWiMS) Compensation: $71,000-$115,000 plus incentives Who We Are livingHR is the remote-first, professional s",
-   "desc": "Position Details Location: Remote (FL, CO, IL, MA, NH, RI, ME, CT, GA, SC, NC, TX, TN) Type: Remote, Full-time Work Model: Remote-first (Work from Where it Makes Sense \u2013 WfWiMS) Compensation: $71,000-$115,000 plus incentives Who We Are livingHR is the remote-first, professional services \"work agency\" created to make work better. We partner with organizations to deliver human-centric, future-of-work-ready HR-managed services, professional services, and products. We believe in taking exceptional care of our people so they can deliver exceptional outcomes for clients, partners, and communities. What You'll Do Own and operate human resources for across industries and company sizes. In addition to providing HR support, this role will lead HRIS/HCM implementations for our clients. You'll be one of the internal experts on our clients' HR tech stack using systems such as HiBob, Lattice, Dayforce, Rippling, UKG, Paylocity Workday, and/or ADP), keeping platforms configured, integrated, compliant, and optimized. Day-to-Day Responsibilities HRIS/HCM System Ownership Administer and maintain the core HRIS platform (e.g., HiBob, Dayforce, Rippling), including workflows, permissions, and data integrity Administer performance and engagement platforms (e.g., Lattice) for goals, reviews, and feedback cycles Manage system integrations across HRIS, performance, payroll, benefits, and other downstream tools Implementation & Optimization Lead configurations for clients implementing new HCM systems to include leading change management, new module rollouts, and system upgrades Build and maintain automated workflows to reduce manual HR admin Partner with People team leaders to translate process needs into system design Data & Compliance Own HR data integrity, reporting, and audit readiness across systems Ensure HRIS practices meet federal, state, and local compliance requirements Deliver dashboards and reporting that support workforce planning and OKRs People Operations & Core HR Optimize HR processes, policies, and systems for efficiency and compliance. Implement core HR practices: onboarding, employee relations, policy development. Advise on federal, state, and local employment law compliance. What We Are Looking For Core Competencies Generalist across livingHR's focus areas (tech, payroll, innovation, people analytics, operations, people and culture), with strong data storytelling skills. Client and project management; owns relationships, deadlines, and delivery end to end. Faci"
-  },
-  {
    "id": "7997b8f06af1",
    "title": "International People Ops Analyst, Benefits",
    "company": "Cribl",
@@ -97,6 +72,54 @@
    "flags": [],
    "snippet": "Headquarters: Remote - United Kingdom Join the company that\u2019s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world\u2019s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition",
    "desc": "Headquarters: Remote - United Kingdom Join the company that\u2019s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world\u2019s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what\u2019s next. We\u2019re one of the fastest\u2011growing private companies and a leading player in a massive, fast\u2011moving market. With a global workforce, we\u2019re remote\u2011first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd. Why You\u2019ll Love This Role As a core member of Cribl\u2019s global People Operations team, the International People Operations Analyst, Benefits oversees the administration and coordination of benefits and leave programs throughout EMEA and APAC, while offering targeted support for US and Canadian benefit plans. Reporting to the Director of International People Operations, this role serves as the internal subject matter expert on international benefits\u2014owning program administration, supporting renewals and roadmap delivery, and ensuring employees across all regions have access to competitive, compliant benefits delivered smoothly. A strong command of benefits technology and AI tooling is central to how this role operates. We\u2019re looking for someone who actively uses AI and modern benefits tech to automate routine tasks, improve documentation quality, and scale benefits delivery as Cribl grows. As An Active Member Of Our Team, You Will\u2026 Regional Benefits & Leave Delivery: Oversee global benefits and statutory leave administration across EMEA and APAC, ensuring accurate, timely delivery and strict alignment with local labor and compliance requirements. Strategic Execution & Renewals: Partner with the Director of International People Operations and the US Benefits Manager to execute roadmap initiatives, including new plan implementations, open enrollment/annual renewals, and ongoing plan optimization. Employee Escalations & Experience: Serve as the primary point of contact for complex benefits inquiries and escalations, delivering prompt, empathetic, and accurate resolutions. Vendor & Broker Management: Cultivate strong partnerships with local vendor"
+  },
+  {
+   "id": "c40f9a4fc76f",
+   "title": "Senior Recruiter, Product",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957653002",
+   "source": "greenhouse:gitlab",
+   "role": "Recruiting",
+   "location": "Remote, United States",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 66,
+   "why": [
+    "remote-first",
+    "mission",
+    "compliance",
+    "full-cycle",
+    "individual contributor"
+   ],
+   "flags": [],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Technical Recruiter, Product, you\u2019ll help build the product organization behind GitLab\u2019s platform for software development, security, and operations. In this individual contributor role, you\u2019ll partner with leaders across Product, Design, and Engineering and own complex product searches from intake through offer acceptance. You\u2019ll use recruiting data and market research to guide hiring decisions, reach candidates from a range of backgrounds, and advise senior leaders on hiring strategy. What you\u2019ll do Own full-cycle searches for Product Managers at multiple levels, including Senior and Principal Product Managers, as well as Group Managers of Product, Directors of Product, and leaders in Product Design and user experience. Track progress against agreed recruiting goals and keep records accurate and up to date in Greenhouse. Lead intake and kickoff conversations with Product leaders to agree on role scope, product strategy, team context, interview plans, and timelines. Challenge expectations constructively when they don\u2019t match what you\u2019re seeing in the market. Design structured, equitable "
+  },
+  {
+   "id": "0a6783d239cb",
+   "title": "Senior Recruiter, Security",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002",
+   "source": "greenhouse:gitlab",
+   "role": "Recruiting",
+   "location": "Remote, United States",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 66,
+   "why": [
+    "remote-first",
+    "mission",
+    "compliance",
+    "full-cycle",
+    "individual contributor"
+   ],
+   "flags": [],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Technical Recruiter, Security, you\u2019ll help GitLab build the teams that protect our DevSecOps platform, our customers, and our company. In this individual contributor role, you\u2019ll partner with leaders across Security and Engineering and own our most complex and specialized security searches from intake through offer close. You\u2019ll use recruiting data and market research to advise senior leaders on hiring decisions and reach candidates from a range of backgrounds in a competitive market. At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world. What you\u2019ll do Own full-cycle searches across application, product, and cloud security; security operations and incident response; security research and threat intelligence; governance, risk, and compliance; and security leadership. Track progress against agreed recruiting goals and keep Greenhouse records accurate and up to date. Lead intake conversations with Security leaders to agree on role scope, technical requirements, team context, interview plans, and timelines. Explain tradeoffs an"
   },
   {
    "id": "2f0845d80ef3",
@@ -217,29 +240,6 @@
    "desc": "Headquarters: Remote About the Team At Netlify, we\u2019re a remote-first, globally distributed company with 120+ employees working across 13 countries around the world. Together, we\u2019re building the platform for building and shipping web apps, with a mission to help anyone bring their ideas to the web. As a Talent Partner, you\u2019ll play a key role in bringing in the people who will shape Netlify\u2019s next stage of growth. You\u2019ll partner closely with hiring leaders to help them make thoughtful, high-quality hiring decisions and will be deeply embedded in understanding this evolving job market and what makes not only great talent, but folks who align with Netlify\u2019s mission. With our team, you\u2019ll recruit across a wide variety of teams and talent markets, owning the full recruiting lifecycle and partnering closely with leaders across Sales, Marketing, Engineering, Product, Finance and other functions. Rather than specializing in one area, you\u2019ll build context quickly, learn what great talent looks like across different parts of the business, and help us find and hire exceptional people. We\u2019ve already built a number of our own tools and workflows on Netlify to make our day-to-day work better, and we\u2019re continuing to experiment with how AI can create even more leverage. With our team, you\u2019ll be using the same platform you\u2019re helping grow the team behind by shipping tools that improve your own work, experimenting with new ways of working, and contributing to how we continue to evolve how we hire. What You'll Do Own full-cycle recruiting across a broad mix of functions - GTM, G&A, and R&D - from intake through accepted offer, without needing a sourcer, coordinator, or ops partner to be effective Run search kickoffs, define and calibrate candidate profiles in partnership with hiring managers, and establish your own search strategy rather than waiting for one to be handed to you Independently develop proactive sourcing approaches for each search and build pipelines of passive talent while continuing to cultivate talent for difficult-to-fill roles and future hiring needs Conduct recruiter screens and develop a clear, evidenced point of view on candidates - sending hiring managers slates with real recommendations Own weekly search meetings with hiring managers: bring funnel data, market feedback, and a perspective on what's working and what isn't; diagnose problems and propose changes rather than just reporting that pipeline is light Act as a trusted talent advisor to hiring ma"
   },
   {
-   "id": "58d8a6902133",
-   "title": "Manager, Legal Lateral Recruiting",
-   "company": "livingHR",
-   "url": "https://jobicy.com/jobs/156759-manager-legal-lateral-recruiting",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "score": 64,
-   "why": [
-    "remote-first",
-    "mission",
-    "full-cycle",
-    "individual contributor"
-   ],
-   "flags": [],
-   "snippet": "Location Remote (FL, CO, IL, MA, NH, RI, ME, CT, GA, SC, NC, TX, TN) The position can be based in any of our approved markets/states listed above. Type : Full-Time Compensation - Base salary: $71,000 - $115,000 plus incentives We offer a competitive base salary complemented by a ",
-   "desc": "Location Remote (FL, CO, IL, MA, NH, RI, ME, CT, GA, SC, NC, TX, TN) The position can be based in any of our approved markets/states listed above. Type : Full-Time Compensation - Base salary: $71,000 - $115,000 plus incentives We offer a competitive base salary complemented by a performance-driven commission structure tied to successful placements. This role is tailored for a strong individual contributor who wants a compensation model that scales directly with their search delivery and results. Who We Are\u2026 Let us introduce ourselves. livingHR is the remote-first, professional services \"work agency\" created to make work better. We partner with organizations to deliver human-centric, future-of-work-ready HR managed services, executive search, and talent solutions. Our Legal Search practice focuses on placing high-caliber legal leadership \u2014 including lateral law firm partners and General Counsel \u2014 who shape the future of organizations. We believe in taking exceptional care of our people so they can deliver exceptional outcomes for clients, partners, and communities. We are adaptable, entrepreneurial, and always looking to iterate and improve. If you thrive in a fast-moving, performance-based environment and believe variety is the spice of life, you will likely enjoy our way of working. To learn more about our Culture Code, Cares Campaign, and our WeBelong work in Diversity, Equity, and Inclusion visit our website: https://livinghr.com/ . As a Full-Time Team Member, We Offer You Autonomy & Flexibility We call it WfWiMS \u2014 \"Work from Where it Makes Sense.\" This flexibility comes with responsibility to self-manage and perform at a high level. Compensation Competitive, fair, and transparent base salary plus incentives for successful placements. Comprehensive Benefits Medical, dental, 401k, STD/LTD, life insurance, and telehealth mental health counseling. Flexible PTO / Paid Holidays Minimum PTO usage encouraged plus 23 paid holidays. A Culture of Impact and Humanity We care about the impact we make and the humanity we extend to each other, our clients, and our community. Position Overview livingHR is seeking a high-performing, agency-experienced Manager, Legal Lateral Recruiting to join our growing Executive Search practice. This is a full-desk role requiring demonstrated success in: Recruiting lateral law firm partners and legal executives Placing General Counsel and Deputy GC talent Managing external client relationships Delivering exceptional legal talent for "
-  },
-  {
    "id": "65bd91a8261c",
    "title": "Senior Payroll & Benefits Administrator",
    "company": "YipitData",
@@ -332,26 +332,29 @@
    "desc": "Headquarters: United States, Remote Job Title: People Operations Coordinator - Temp to FTE Opportunity, 3 month contract Job Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Salesloft is building the next era of enterprise revenue \u2014 one where teams make confident decisions powered by AI and real signals. By combining our scale, insights, and AI innovation, we're building the industry's first Predictive Revenue System, enabling humans and AI to work together to make smarter decisions and drive consistent growth. With thousands of customers using our platforms every day, we have an unmatched view into how revenue is actually won \u2014 the Revenue Context that reveals what happens, when, and with what outcome. This gives us a unique opportunity to transform an entire category and set a new benchmark for how modern revenue teams operate. Join us to help transform how companies around the world run revenue \u2014 and build the platform that will guide leading revenue teams into the future. THE OPPORTUNITY: At Salesloft, our People Operations Coordinator is foundational to a high-performing People team. Each coordinator embeds with their assigned business function(s) (e.g., Engineering, Marketing, Sales) to provide full employee lifecycle support, from offer through exit. As the first point of contact for employees and managers, coordinators deliver high-volume, high-accuracy service across HR transactions, data, leave, employee relations support, and employee questions, creating a consistently excellent employee experience. They partner closely with People Business Partners, keeping the work moving, the data clean, and the PBP fully informed, and work alongside Total Rewards, Benefits and Mobility, and Talent Acquisition so programs run smoothly. Each coordinator also serves as the expert for an assigned country, bringing local compliance knowledge, language, and time zone coverage to the team. Working within a shared services model, coordinators cover for one another across functions during peak periods and absences, and bring back improvements that strengthen the whole team. This is a broad, high-visibility role and a clear path toward People Business Partner or People Operations leadership. About 60 - 70% of your time supports your assigned business function(s) and their People Business Partner. That includes lifecycle transactions, employee data, questions, ER support, and"
   },
   {
-   "id": "79ed826cd563",
-   "title": "Senior Recruiter",
-   "company": "Tremendous",
-   "url": "https://jobicy.com/jobs/164126-senior-recruiter-2",
-   "source": "jobicy",
+   "id": "1cf73fcb3788",
+   "title": "Recruiting Coordinator (Contract)",
+   "company": "TRM Labs",
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-recruiting-coordinator-contract",
+   "source": "wwr",
    "role": "Recruiting",
-   "location": "LATAM, Canada, USA",
+   "location": "Asia Only",
    "restricted": false,
    "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
    "score": 59,
    "why": [
+    "async",
     "fully remote",
-    "nonprofit",
-    "full-cycle"
+    "mission",
+    "compliance"
    ],
-   "flags": [],
-   "snippet": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researc",
-   "desc": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR teams, nonprofits, and platform businesses) rave about how fast and easy Tremendous is to use. Check out our ratings on G2 . Tremendous is profitable and growing without outside investors. We're a fully remote, high-documentation, low-meeting culture, which means more time for what matters in both your professional and personal life. The team agrees\u2013 our employee NPS is in the high 80s. About the role We're hiring a Senior Recruiter to help build an exceptional team at Tremendous. In this role, you'll own the hiring process end-to-end and partner directly with leadership on talent strategy. We're committed to getting the right people, not just filling seats. You'll need sharp instincts for what makes people successful here and the judgment to consistently identify top talent. What you'll do Own full-cycle recruiting for technical and non-technical roles across all teams Use your understanding of the talent landscape to source high-caliber candidates Conduct initial screens and coordinate interview processes Partner with leaders to refine requirements and calibrate on ideal candidate profiles Make strategic recommendations on talent acquisition Understand funnel dynamics and manage sourcing volume to keep pipelines healthy What you'll bring 2+ years of full-cycle recruiting experience, within 5+ years of total work experience Startup experience strongly preferred Knowledge of the tech talent market and where strong candidates come from Experience maintaining quality while moving quickly in demanding environments Strong written communication skills (essential for our high-documentation culture) An eye for what makes candidates successful beyond paper qualifications Proficiency with recruiting software and tools (Ashby, LinkedIn Recruiter, etc.) Comfort leveraging AI tools and emerging technologies What's cool about the role You\u2019ll help build a world-class team as we expand globally Direct partnership with leadership on strategic hires Competitive pay and equity. Base salary for this role: $120,000 to $160,000. Real benefits. 100% covered health (US), unlimited PTO, 12-16 weeks paid parental leave. Fully remote. Work from anywhere in the Americas. Great culture. Re"
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "Headquarters: New Delhi, India Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating",
+   "desc": "Headquarters: New Delhi, India Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. We\u2019re looking for a highly organized and proactive Recruiting Coordinator (Contractor) to support our Talent team in delivering an exceptional candidate experience. In this role, you\u2019ll work closely with recruiters, hiring managers, and candidates to schedule interviews and keep our hiring processes running smoothly and efficiently. This is an exciting opportunity to contribute to a fast-paced, high-growth startup and play a key role in our mission to attract world-class talent. The impact you\u2019ll have here: Coordinate interviews across multiple time zones, ensuring seamless communication between candidates, hiring managers, and interviewers. Serve as the first point of contact for candidates, providing timely updates and ensuring a positive and professional experience throughout the process. Support the talent team by maintaining accurate data in our Applicant Tracking System (Ashby) and assisting with reporting needs. Identify and suggest opportunities to streamline and improve our recruiting workflows. Partner with recruiters and hiring managers to ensure clarity and alignment on scheduling priorities and updates. What we\u2019re looking for: 3+ years of experience in a recruiting coordinator role, ideally in a fast-paced environment. Proficiency with scheduling tools (e.g., Google Calendar, Ashby) Exceptional organizational skills with a keen eye for detail and accuracy. Ability to prioritize tasks, manage competing deadlines, and thrive in a dynamic, high-growth environment. Excellent written and verbal communication skills, with a customer-centric mindset. Comfortable working across time zones and adapting to changing priorities. This position is open to candidates located in India (Remote) About the Team: Our talent team is fully remote, embracing async communication and collaboration through Slack channels, thorough documentation, and proactive updates to keep work moving forward smoothly across time zones. We\u2019re committed to structured alignment, holding weekly hiring syncs for each role, weekly team sourcing syncs, and bi-weekly team meetings to ensure ev"
   },
   {
    "id": "ac6acee03117",
@@ -372,6 +375,48 @@
    "flags": [],
    "snippet": "Hi, I\u2019m Kayla :) I lead global community activation within Partnerships at Ashby . Before joining a year ago, I spent 15 years in TA and was an Ashby customer. I made the move out of TA into this role, and nothing I\u2019d learned has gone to waste. If anything, I\u2019ve learnt even more ",
    "desc": "Hi, I\u2019m Kayla :) I lead global community activation within Partnerships at Ashby . Before joining a year ago, I spent 15 years in TA and was an Ashby customer. I made the move out of TA into this role, and nothing I\u2019d learned has gone to waste. If anything, I\u2019ve learnt even more from the community. It\u2019s genuinely one of the most rewarding and fun roles I\u2019ve had. We\u2019re hiring an experienced TA Expert & Community Lead in AMER to help expand one of our most successful GTM experiments: a high-touch, customer-led approach to growth. The model is already working in EMEA, built on curated events, product education and early community activation.\u2014to create meaningful impact across the funnel. You\u2019ll own it across the US, from customer breakfasts and curated experiences to enablement sessions and product demos. This role suits someone who has worked with Ashby All-in-One, has a solid background in TA, and cares about tools, process, hospitality and community building. It also works well for TA people who still love the work but want to use what they know somewhere new. You\u2019ll work closely with Sales, CS and Product Marketing, own a region end-to-end, and see how community connects to pipeline and retention. A quick summary on travel, since it\u2019s usually the first question, and we know it means time away from home: you\u2019ll have events around twice a month, usually for around four days. There is flex, though. I\u2019m a mum of three, and in this role, I\u2019ve been able to stay home and take meaningful time off during every school holiday. We plan the calendar well in advance, so you\u2019ll know what\u2019s coming and can sort things at home with plenty of notice. It\u2019s also one of the best parts of the job. I\u2019ve met some amazing people and had some really cool experiences along the way, from hosting a dinner cruise on the Seine and a TA leader workshop with a partner at the Shangri-La Paris, to spending time in customers\u2019 offices in Stockholm, our company offsite in Playa Del Carmen, and hosting the mainstage at our first Ashby One London. What you\u2019ll do Lead AMER Community Events Run community events across target AMER markets. Event types might include: Customer learning breakfasts A mixed ecosystem event for customers and prospects Partner cocktail events or roundtables co-hosted with local ecosystem players Build and nurture relationships with TA leaders Partner with Event Ops on venue selection, invites, and post-event recaps Drive improvement and reimagine how we can show up in a "
+  },
+  {
+   "id": "8ca91f8e6bf3",
+   "title": "Recruiting Coordinator",
+   "company": "Doma Technology LLC",
+   "url": "https://weworkremotely.com/remote-jobs/doma-technology-llc-recruiting-coordinator",
+   "source": "wwr",
+   "role": "Recruiting",
+   "location": "USA Only",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 56,
+   "why": [
+    "fully remote",
+    "mission"
+   ],
+   "flags": [],
+   "snippet": "Headquarters: United States URL: https://www.domaonline.com If you\u2019re good at what you do, you can work anywhere. If you\u2019re the best at what you do, come work for Doma Technology. About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, ",
+   "desc": "Headquarters: United States URL: https://www.domaonline.com If you\u2019re good at what you do, you can work anywhere. If you\u2019re the best at what you do, come work for Doma Technology. About Us Doma Technology LLC offers solutions for lenders, real estate professionals, title agents, and homeowners that make closings vastly simpler and more efficient, reducing cost and increasing customer satisfaction. Our Values Obsessively Entrepreneurial - We encourage calculated risk-taking, and we know that some of our best learning happens by making mistakes along the way. People First - We communicate with honesty and respect to our customers, colleagues, and partners. Better Together - We believe diversity, equity and inclusion creates value through the differences in our backgrounds, experiences, and perspectives. Act with Integrity - We hold ourselves to the highest ethical standards in all of our business practices. Recruiting Coordinator (Contract) About the Role Doma is looking for a Recruiting Coordinator to be the right hand of our talent function. This is a contract role with no set end date, supporting hiring across the entire company, including Corporate Support, Business Development, Technology, and Executive roles. We are a lean team, so you will work directly with our head of recruiting and own the day to day mechanics of our hiring process, from a candidate's first touchpoint through a new hire's first day. If you love keeping a lot of moving pieces organized and making every candidate feel taken care of, this role is for you. What You'll Do Own interview scheduling for hiring manager interviews, technical interviews, panels, and executive conversations across multiple time zones Manage candidate communications at every stage so candidates always know where they stand Disposition candidates in Greenhouse in a timely and respectful way, and keep pipeline data clean and accurate Collect interview feedback and follow up with hiring teams to keep decisions moving Prepare offer letters and see them through approvals and signature Coordinate onboarding for new hires, including paperwork, equipment, and first day logistics Keep hiring managers and interviewers updated on candidate status and next steps Help maintain recruiting reports, templates, and process documentation Support other People & Talent projects as needed What You Bring 2+ years of experience as a Recruiting Coordinator Experience working in an applicant tracking system; Greenhouse strongly preferr"
+  },
+  {
+   "id": "a8c635113d44",
+   "title": "Recruiter",
+   "company": "infisical",
+   "url": "https://jobicy.com/jobs/165116-recruiter-3",
+   "source": "jobicy",
+   "role": "Recruiting",
+   "location": "Canada, USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 56,
+   "why": [
+    "mission",
+    "full-cycle"
+   ],
+   "flags": [],
+   "snippet": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, datab",
+   "desc": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We\u2019ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face, OpenRouter, LG, and NVIDIA. Join us on a mission to make security easier for all developers \u2014 starting with secrets management. We\u2019re looking to hire exceptional talent to join us in building the open source security infrastructure stack for the AI era. About the role We\u2019re looking for a Recruiter to help us build the team behind the open source security infrastructure stack. You\u2019ll own hiring end to end, focusing on Engineering, GTM, and everything in between! You\u2019ll be working closely with our leadership to: Define role requirements, align on talent bar and present well-calibrated candidate slates. Map talent across developer tools, infrastructure, and security companies, and build pipelines of both active and passive candidates through direct outreach, referrals, and open source communities. Run a fast, rigorous interview process that keeps candidates, interviewers, and hiring managers excited. Structure and negotiate offers, guiding candidates through to close. Track funnel metrics and use them to spot issues early and improve how we hire. Use and build AI tools across sourcing, outreach, and screening to move faster without compromising candidate experience. Shape recruitment marketing and nurture campaigns that tell Infisical\u2019s story to the candidates we want to hire. Requirements 3+ years of full-cycle recruiting experience, ideally at high-growth startups. Proven success hiring in niche, competitive technical talent markets, with hires you can point to from your own outreach. Strong technical literacy: comfortable discussing infrastructure, distributed systems, and developer tooling with engineers or sales talent. Exceptional attention to detail and clear, compelling written and verbal communication. A bias toward action: able to make decisions with incomplete information, iterate quickly, and take calculated risks. Experience with Ashby. Based in the US or Canada. Nice to have Experience recruiting for developer tools, infrastructure, or security companies. Experience as an early recruiter, building recruiting processes and systems fr"
   },
   {
    "id": "3f84c09d0315",
@@ -556,54 +601,6 @@
    "desc": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge and Scalelogix\u2120 hyperscale edge data centers in 13 markets across the United States and Canada along with a carrier-dense ecosystem of 710+ networks, 360+ cloud providers, 35+ onramps and seven Internet exchanges. We provide our nearly 2,000 customers with direct access to our local operations teams, resulting in strong partnerships enabled by exceptional operational support and unparalleled customer service. Backed by one of the largest North American infrastructure funds, Cologix's experienced leadership team, certified staff and commitment to ESG initiatives help form a culture that values our people, our environment and our clients. This is a fully remote position About the Position: Reporting to the Senior Director, Talent Acquisition, the Talent Acquisition Consultant (Contract) will lead the staffing efforts to attract and screen a diverse pool of qualified and capable talent for the Data Center Operations organization. We are looking for someone who cares deeply about the candidate and hiring manager experience as well as an ability to quickly learn complex requirements for specialized roles. The role is a temporary, contract role covering a leave (4-5 months). What you do daily: Collaborates with department managers to identify and draft detailed and accurate job descriptions and hiring criteria Responsible for job posting and advertisement processes Schedules interviews for all roles and communicates with candidates throughout the interview process Completes initial screenings of candidates and makes recommendations to hiring team on candidates to move forward in the process Assists with and drives the interview process, attending and conducting feedback sessions with managers, directors, and other stakeholders Collaborates with the hiring manager and/or other human resource staff during the offer process, identifying and recommending salary ranges, incentives, start dates, and other pertinent details Ensures compliance with federal, state, provincial and local employment laws and regulations, and company policies Maintains recruiting databases and ATS (Lever) for recruiting reporting accuracy Performs other duties as assigned What makes you a good fit: Bachelor\u2019s degree in human resources or related field, or equivalent work experi"
   },
   {
-   "id": "ef11ed733310",
-   "title": "Contract Life Sciences Recruiter",
-   "company": "CAI",
-   "url": "https://jobicy.com/jobs/164066-contract-life-sciences-recruiter",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "score": 54,
-   "why": [
-    "mission",
-    "compliance",
-    "full cycle"
-   ],
-   "flags": [
-    "fast-paced"
-   ],
-   "snippet": "Are You Ready? CAI is a professional services company established in 1996 that has grown year over year to nearly 750 people worldwide. For Life Sciences and Mission Critical industries that need to deliver critical solutions in high-stakes environments, we provide accelerated op",
-   "desc": "Are You Ready? CAI is a professional services company established in 1996 that has grown year over year to nearly 750 people worldwide. For Life Sciences and Mission Critical industries that need to deliver critical solutions in high-stakes environments, we provide accelerated operational readiness and unparalleled performance at the highest standard through our rigorous approach, field-tested processes, and elite expertise developed over 30 years. Our approach is simple because our purpose informs everything we do: We exist to be the trusted solution for our clients as they strive to build a better working world and improve human experience. At CAI, we are committed to living our Foundational Principles, both professionally and personally: We act with integrity We serve each other We serve society We work for our future At CAI, we believe in a relentless dedication to excellence, pushing boundaries, and surpassing expectations. From the beginning, we\u2019ve challenged ourselves to do what others wouldn\u2019t. Not just setting industry standards but redefining them entirely. We are bold in our thinking and creative in our approach. We operate at the intersection of wisdom and technology and thrive when they come together with humanity. For us, operational readiness isn\u2019t simply a goal. It\u2019s a way of life. Because tomorrow demands to be at the forefront of today. We do this through tireless effort, precision, efficiency, and an unwavering belief that there is always room for advancement. We\u2019re not interested in how it used to be done. We\u2019re obsessed with how it will be done. We are seeking an experienced Contract Recruiter to join our Talent Acquisition Team and support our Life Sciences Hiring in North America. In this role, you will focus on sourcing, attracting, and hiring top talent for engineering roles within the biopharmaceutical manufacturing space including validation engineers, process engineers, and quality professionals. Key Responsibilities: - Partner with hiring managers to understand technical requirements, team dynamics, and role expectations for life sciences manufacturing positions (e.g., validation engineers, CQV engineers, CSV engineers, etc.). - Develop and execute innovative sourcing strategies to build diverse pipelines of qualified candidates through networking, research, referrals, and direct outreach. - Manage the full cycle recruiting process, including screening, interview coordination, offer negotiation, and candidate onboarding support"
-  },
-  {
-   "id": "2c9ea8d32824",
-   "title": "(787) HR Analyst",
-   "company": "Arlo Solutions",
-   "url": "https://jobicy.com/jobs/164065-787-hr-analyst",
-   "source": "jobicy",
-   "role": "HRIS",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "score": 54,
-   "why": [
-    "mission",
-    "shrm",
-    "compliance"
-   ],
-   "flags": [
-    "fast-paced"
-   ],
-   "snippet": "Company Summary Arlo Solutions (Arlo) is an information technology consulting services company that specializes in delivering technology solutions. Our reputation reflects the high quality of the talented Arlo Solutions team and the consultants working in partnership with our cus",
-   "desc": "Company Summary Arlo Solutions (Arlo) is an information technology consulting services company that specializes in delivering technology solutions. Our reputation reflects the high quality of the talented Arlo Solutions team and the consultants working in partnership with our customers. Our mission is to understand and meet the needs of both our customers and consultants by delivering quality, value-added solutions. Our solutions are designed and managed to not only reduce costs, but to improve business processes, accelerate response time, improve services to end-users, and give our customers a competitive edge, now and into the future. Position Overview The HR Analyst plays a critical role in supporting end-to-end HR service delivery, including providing analytical, operational, and coordination support across Personnel Administration, Benefits, Payroll coordination, as well as Onboarding and Offboarding activities. This role is responsible for running and analyzing HR reports, tracking HR KPIs, supporting coordination between HR and Talent Acquisition for seamless handoffs, facilitating day-to-day HR operations, and ensuring data accuracy and process consistency across HR systems. The HR Analyst partners closely with HR leadership, Recruitment, Payroll, and Program stakeholders to support day-to-day HR operations while enabling data-driven decision-making across the employee lifecycle. Work Location: Washington, D.C. area (remote) Clearance: N/A Job Responsibilities and/or Success Factors HR Operations & Service Delivery Support end-to-end HR service delivery across personnel actions, employee lifecycle changes, and HR transactions. Coordinate closely with Payroll to ensure accurate processing of hires, terminations, changes, and audits. Assist with benefits administration coordination, including eligibility tracking, enrollments, and employee inquiries. Support general HR inquiries and conduct research of policies and procedures, as needed. Maintain accurate employee data across HR systems and ensure compliance with internal policies and applicable regulations. Support onboarding, offboarding, and employee documentation processes in partnership with HR leadership. Partner with Recruiters and Hiring Managers to ensure hiring processes are followed and timelines are met. HR Reporting, Analytics & KPIs Run standard and ad-hoc HR reports related to headcount, turnover, hiring activity, benefits, and workforce trends. Track and maintain HR and Talent Acquisi"
-  },
-  {
    "id": "4af7c313245a",
    "title": "Recruiter - Technical",
    "company": "Mercury",
@@ -644,26 +641,6 @@
    ],
    "snippet": "Headquarters: Los Angeles, California, United States URL: https://myjobs.adp.com/bci/cx/job-listing Talent Acquisition Recruiter (Temp to Hire) Compensation: $32-$35/hr Location: California (Remote) Blackstone Consulting, Inc is seeking a Talent Acquisition Recruiter to join thei",
    "desc": "Headquarters: Los Angeles, California, United States URL: https://myjobs.adp.com/bci/cx/job-listing Talent Acquisition Recruiter (Temp to Hire) Compensation: $32-$35/hr Location: California (Remote) Blackstone Consulting, Inc is seeking a Talent Acquisition Recruiter to join their team. This role will be supporting recruitment efforts for our National Healthcare client throughout California. Job Description: The contract Talent Acquisition Recruiter has overall responsibility for the delivery of Talent & Acquisition transactional processes and reporting, as well as leading the progression of the function and the broadening of the scope of services provided. Future state of the HR Service Center may include multi-region focus (e.g.,East, West, Southwest, Southeast, North and South), expanded services beyond basic transactional support; as well as extending reach into supporting adjacent areas such as Global Mobility, and Staffing/Recruiting process standardization, centralization and all employee relations and HR support. This role will ensure smooth integration with other company functions including; due diligence, integration planning, execution and transition, employee relations, HR strategy projects, employee communications and may include the following responsibilities. Duties and Responsibilities 70% of the time: Design and implement a local recruiting strategy Develop and employ traditional sourcing strategies and resources Seek out candidates with the right combination of experience, education and skills to fill a variety of security roles Develop and execute formal Recruiting Plans ensuring the timely delivery of resources, candidates and alignment with corporate goals and strategies Prepare and post jobs to appropriate job boards, newspapers, colleges, etc. as needed Screen candidates resume and job applications Conduct interviews using various reliable personnel selection tools/methods to filter candidates Assess applicants\u2019 relevant knowledge, skills, soft skills, experience and aptitudes Ensure all administrative duties, record keeping, and metrics are kept current within 15 days of the occurrence Maintain Open Post Log, and candidate status reports Participate in weekly recruiting and strategy meetings Attend and host virtual Job Partner with regional senior leadership team for all Human Resource related activities Other duties as assigned. Team Member Engagement (Pre-Employment-On-Boarding, Training) 20% of the time: Assist with region recrui"
-  },
-  {
-   "id": "eb50212be49a",
-   "title": "Recruiter",
-   "company": "DiLucci CPA",
-   "url": "https://weworkremotely.com/remote-jobs/dilucci-cpa-recruiter",
-   "source": "wwr",
-   "role": "Recruiting",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-07",
-   "first_seen": "2026-11-07",
-   "score": 53,
-   "why": [
-    "full-cycle"
-   ],
-   "flags": [],
-   "snippet": "Headquarters: United States URL: https://diluccicpa.na.teamtailor.com Recruiter Schedule: Full-Time Location: Remote candidates must be based in FL, NV, TN, TX, or UT About the role: Do you love the hunt for great talent? Do you want to join a growing team where your work shapes ",
-   "desc": "Headquarters: United States URL: https://diluccicpa.na.teamtailor.com Recruiter Schedule: Full-Time Location: Remote candidates must be based in FL, NV, TN, TX, or UT About the role: Do you love the hunt for great talent? Do you want to join a growing team where your work shapes the firm and your career can grow with it? As our Recruiter, you\u2019ll run full-cycle recruiting for open roles across the firm. You\u2019ll source, screen, and move candidates through a recruiting process that you'll have a hand in continuing to shape. You\u2019ll work in that process every day and help improve it as we learn what works. As the firm scales and the recruiting function matures, you\u2019ll have the chance to take on more responsibility, shape new processes, and grow your career here. Why you'll love this role: This is not a big corporate job where you own 5% of the outcome, sit through endless meetings, and wait years for someone to give you more responsibility. We\u2019re a small, fast-growing firm. That means real ownership and a real opportunity to grow with us. We work hard. We move fast. We have fun. And we\u2019re building something big. If you want to become ridiculously good at what you do, take ownership of your work, and help build something you\u2019re proud of\u2026keep reading. What You'll Do Fill the roles Manage full-cycle recruiting across the firm, including tax preparers, tax managers, accounting, admin, and support roles Proactively source and headhunt candidates rather than waiting on inbound applicants Manage multiple open positions at the same time Build and maintain pipelines for roles we haven\u2019t posted yet Own the screen Write job postings and run candidate interviews using our interview guides and screening criteria Decide who advances and who doesn\u2019t, so leadership only meets candidates worth meeting Present well-vetted shortlists with clear recommendations Hiring decisions rest with leadership. Your job is to make them easy, fast, and well informed. Keep improving it Keep candidates informed and follow up consistently throughout the process Track key recruiting metrics, like time to fill, source of hire, pipeline health, and offer acceptance Share what you learn and suggest improvements to our processes and tools Grow with the function as it scales What We're Looking For Must have 2+ years of recruiting or talent acquisition experience Proven sourcing and headhunting experience; you don\u2019t rely on inbound applicants Experience managing multiple open roles at once in a high-volu"
   },
   {
    "id": "a529098b9658",
@@ -824,6 +801,29 @@
    "desc": "Headquarters: Chicago, Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Recruiting team builds Stripe\u2019s culture by connecting exceptional talent with our highest-impact business needs. We bring Stripe\u2019s operating principles to life through thoughtful, consistent hiring practices, a high-quality candidate experience, and data-informed partnership with the business. What you\u2019ll do Stripe is looking for a consultative, creative recruiter to support critical Core Business functions. You will partner with senior leaders who shape Stripe\u2019s financial strategy, external narrative, long-term growth, and company-wide decision-making. This is a high-impact portfolio with varied talent markets, senior stakeholders, and roles where the quality of each hire can influence how Stripe operates and grows. You will own full-cycle recruiting, advise leaders on hiring strategy and market conditions, and build trusted relationships with candidates and hiring teams. This is a 12 month fixed term contract and you are employed directly through Stripe. Responsibilities Partner with senior leaders to understand business priorities, define hiring plans, and develop recruiting strategies that support headcount goals. Own the full recruiting lifecycle, from intake and sourcing through offer acceptance and onboarding handoff. Advise hiring teams on talent-market conditions, candidate availability, competitive dynamics, and hiring approaches for specialized and senior roles. Develop and execute sourcing strategies that build broad, qualified candidate pipelines for current and future hiring needs. Build strong candidate relationships and deliver a thoughtful, timely candidate experience throughout the process. Use recruiting data to track progress, identify risks and opportunities, and provide clear updates to business leaders. Improve recruiting processes where needed, testing practical changes that help hiring teams move with clarity and consistency. Partner closely with cross-functional teams,"
   },
   {
+   "id": "d8b899190080",
+   "title": "Senior Talent Acquisition Manager",
+   "company": "OKX",
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-talent-acquisition-manager",
+   "source": "wwr",
+   "role": "Recruiting",
+   "location": "Anywhere in the World",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "score": 51,
+   "why": [
+    "mission",
+    "compliance"
+   ],
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "Headquarters: Dubai, United Arab Emirates; EMEA; Remote Roles - EMEA About the Opportunity Our recruiting team is a core strategic driver of OKX's success. We build the foundation of our future by hiring extraordinary talent who share our mission of building an inclusive future o",
+   "desc": "Headquarters: Dubai, United Arab Emirates; EMEA; Remote Roles - EMEA About the Opportunity Our recruiting team is a core strategic driver of OKX's success. We build the foundation of our future by hiring extraordinary talent who share our mission of building an inclusive future of finance. We are looking for a Senior Talent Acquisition Manager to partner with our core business teams as we expand our footprint across EMEA and globally. In this role, you will act as a strategic talent partner and operational leader\u2014building and cultivating executive and specialized talent pipelines, navigating nuanced regional markets, and optimizing end-to-end recruitment delivery. You will have the opportunity to architect hiring processes from scratch, drive proactive sourcing strategies prioritizing diversity, and help shape the next evolution of OKX. This role reports to the Head of Talent Acquisition. What You\u2019ll Be Doing Strategic Talent Leadership: Define, design, and lead end-to-end talent acquisition strategies across corporate governance, legal, compliance, risk, and operational business functions as organizational priorities scale. Proactive Sourcing & Pipeline Architecture: Build and execute targeted sourcing campaigns to engage and close high-caliber passive talent across global and EMEA talent hubs. Regional Market Navigation: Navigate complex EMEA hiring dynamics, proactively managing regional notice periods, candidate expectations, and competitive talent pools to maintain velocity and operational efficiency. Talent Intelligence & Advisory: Conduct competitor mapping and gather market intelligence across fintech, traditional banking, and crypto to advise leadership on talent trends, salary benchmarks, and organizational design. Employer Value Proposition: Articulate OKX\u2019s vision to bridge traditional corporate and financial services talent into Web3 and decentralized finance. Complex Negotiations & Closing: Direct senior-level offer formulations, equity/token incentive structuring, and complex negotiations, partnering closely with People Operations for seamless onboarding. Hiring Manager Coaching & Governance: Act as an expert advisor, upskilling hiring managers and interview panels on structured assessment frameworks, interview best practices, and high-touch candidate experience. What We Look For In You Experience: 6+ years of full-lifecycle talent acquisition experience within a fast-paced corporate environment, high-growth fintech/financial services firm, "
+  },
+  {
    "id": "b27676c1fc00",
    "title": "HR Business Partner",
    "company": "MissionWired",
@@ -845,42 +845,6 @@
    ],
    "snippet": "MissionWired and BWF Zuri are sister companies with a shared purpose: helping nonprofits and progressive organizations raise the money that moves their missions forward. Together, we walk alongside our partners through the whole donor journey, from building communities of support",
    "desc": "MissionWired and BWF Zuri are sister companies with a shared purpose: helping nonprofits and progressive organizations raise the money that moves their missions forward. Together, we walk alongside our partners through the whole donor journey, from building communities of supporters at scale to landing the transformational gifts that change what\u2019s possible. We know fundraising is getting harder. Fewer people are giving, everyone is competing for attention, goals keep growing, and technology and AI are changing how supporters connect with the causes they care about. Our partners need people who will dream big with them, then roll up their sleeves and make it happen. At MissionWired, we help nonprofit organizations and Democratic campaigns advance their revenue and cause. By unifying direct response programs \u2013 from email, direct mail, and advertising to analytics, creative, and acquisition \u2013 we\u2019ve helped raise over $5 billion for our partners. Our team brings tech intelligence, empathetic storytelling, and an unrivaled agility to every partnership. We proudly work alongside world-changing nonprofit clients including Human Rights Watch, Innocence Project, and the American Red Cross \u2013 as well as major Democratic committees and competitive Senate and gubernatorial races. At BWF Zuri, the nonprofit sector\u2019s most comprehensive fundraising consulting firm, we support every step of the donor journey. That means the systems and programs that keep supporters engaged, the strategies that inspire generosity, and the expertise it takes to secure major gifts and make every donor feel valued. At heart, we\u2019re progress-obsessed do-gooders who care deeply about social change. We bring deep expertise, fresh thinking, and talented people to every partnership, all in service of stronger fundraising, closer donor relationships, and lasting impact. As an equal-opportunity employer dedicated to building and sustaining an inclusive community, we are deeply committed to equality, equity, and inclusion. Representation and diversity of thought strengthen our work with clients to change the world. Every new team member broadens our perspective and allows us to think bigger. We\u2019ll be at our best when people from underrepresented communities and people with a range of perspectives and lived experiences want to come, stay, and push the boundaries of what\u2019s possible. Overview : As HR Business Partner, you will support managers and employees at MissionWired and BWF Zuri in all things people"
-  },
-  {
-   "id": "b0baa0c63076",
-   "title": "Senior Recruiter",
-   "company": "Cielo",
-   "url": "https://weworkremotely.com/remote-jobs/cielo-senior-recruiter",
-   "source": "wwr",
-   "role": "Recruiting",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "score": 50,
-   "why": [],
-   "flags": [],
-   "snippet": "Headquarters: Wauwatosa, WI, United States Company Description Are you ready to accelerate your career? As a Cielo Senior Recruiter, you will be responsible for service excellence throughout the recruitment cycle. You will act as a brand ambassador for the client, focusing on del",
-   "desc": "Headquarters: Wauwatosa, WI, United States Company Description Are you ready to accelerate your career? As a Cielo Senior Recruiter, you will be responsible for service excellence throughout the recruitment cycle. You will act as a brand ambassador for the client, focusing on delivering exceptional talent while providing proactive and timely communication on the status of the search. As a subject matter expert in talent acquisition, you will provide consultative direction and industry expertise to hiring leaders. You will act as a mentor for Recruiters and other team members. Job Description Duties and Responsibilities: Lead detailed intake meetings with hiring managers to determine position specifications, providing relevant market data and recommendations. Collaborate with internal stakeholders and departments to develop and manage recruitment marketing and sourcing strategies. Evaluate candidate profiles against position requirements and deliver strong candidate slates, while building talent pipelines. Keep candidates engaged throughout the process with timely updates on their progress. Partner with hiring leaders to determine offer details, using market data and compensation guidelines to support recommendations. Mentor Recruiters and other team members. Qualifications Position Requirements: Bachelor\u2019s degree in business, management, human resources or related field (or equivalent experience). Significant recruiting experience, with demonstrated successes in a corporate, RPO or agency setting. Familiarity with recruitment technologies such as Applicant Tracking Systems (ATS) and social media tools. Knowledge of common Human Resources principles, practices and metrics related to talent acquisition. [Niche sector/industry knowledge.] A career at Cielo will give you the opportunity to work with the industry\u2019s smartest people and to take ownership of your success! Cielo is a brand that reflects our big idea \u2013 that talent is rising \u2013 and with it our opportunity to rise above. We create careers for ambitious people by moving beyond traditional assumptions of what it means to work in talent acquisition. Cielo is the world's leading Talent Acquisition Partner. We deliver a better talent experience for everyone through Talent Acquisition, Search, Consulting, and Digital Accelerators\u2122. With our fresh approach \u2013 we design and build comprehensive, proven solutions inspired by technology to find and keep the unique talent that elevates our clients above the competi"
-  },
-  {
-   "id": "2a7f687f017f",
-   "title": "Recruiter-Financial Services",
-   "company": "Cielo",
-   "url": "https://weworkremotely.com/remote-jobs/cielo-recruiter-financial-services",
-   "source": "wwr",
-   "role": "Recruiting",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "score": 50,
-   "why": [],
-   "flags": [],
-   "snippet": "Headquarters: Wauwatosa, WI, United States Company Description Are you ready to accelerate your career? As a Cielo Recruiter , you will be responsible for service excellence throughout the recruitment cycle. You will act as a brand ambassador for the client, focusing on deliverin",
-   "desc": "Headquarters: Wauwatosa, WI, United States Company Description Are you ready to accelerate your career? As a Cielo Recruiter , you will be responsible for service excellence throughout the recruitment cycle. You will act as a brand ambassador for the client, focusing on delivering exceptional talent while providing proactive and timely communication on the status of the search. As a subject matter expert in talent acquisition, you will provide consultative direction and industry expertise to hiring leaders. Salary: 95k Work Setup: Remote Language(s): English Work Hours: Mon-Fri Industry Experience: Financial Services Technology Job Description Duties and Responsibilities: Lead detailed intake meetings with hiring managers to determine position specifications, providing relevant market data and recommendations. Collaborate with internal stakeholders and departments to develop and manage recruitment marketing and sourcing strategies. Evaluate candidate profiles against position requirements and deliver strong candidate slates while building talent pipelines. Keep candidates engaged throughout the process with timely updates on their progress. Partner with hiring leaders to determine offer details, using market data and compensation guidelines to support recommendations. Qualifications Position Requirements: High school diploma. Recruiting experience with demonstrated successes in a corporate, RPO or agency setting. Familiarity with recruitment technologies such as Applicant Tracking Systems (ATS) and social media tools. Knowledge of common Human Resources principles, practices and metrics related to talent acquisition. A career at Cielo will give you the opportunity to work with the industry\u2019s smartest people and to take ownership of your success! Cielo is a brand that reflects our big idea \u2013 that talent is rising \u2013 and with it our opportunity to rise above. We create careers for ambitious people by moving beyond traditional assumptions of what it means to work in talent acquisition. Cielo is the world's leading Talent Acquisition Partner. We deliver a better talent experience for everyone through Talent Acquisition, Search, Consulting, and Digital Accelerators\u2122. With our fresh approach \u2013 we design and build comprehensive, proven solutions inspired by technology to find and keep the unique talent that elevates our clients above the competition. Cielo is an equal opportunity employer and will not discriminate against any applicant for employment because of ra"
   },
   {
    "id": "970d8c166445",
@@ -947,6 +911,28 @@
    ],
    "snippet": "Headquarters: Costa Rica URL: https://jobs.workable.com/company/pJZUz2ANxJuHMuumVEfdhB/jobs-at-vivant Vivant is a US-based managed services provider delivering enterprise-grade internet, phone, and network solutions to restaurants, medical offices, auto dealers, and service busin",
    "desc": "Headquarters: Costa Rica URL: https://jobs.workable.com/company/pJZUz2ANxJuHMuumVEfdhB/jobs-at-vivant Vivant is a US-based managed services provider delivering enterprise-grade internet, phone, and network solutions to restaurants, medical offices, auto dealers, and service businesses across the United States, trusted by brands like Dunkin', Buffalo Wild Wings, Dave's Hot Chicken, Jimmy John's, and many more. We're hiring a LATAM-based Talent Acquisition Specialist to keep our hiring managers' calendars full of qualified first-round interviews. You'll own top-of-funnel recruiting for US-facing roles (technical support, network and VoIP support, sales, project coordination, and admin), working directly with US-based leaders in a fast-paced environment. KEY RESPONSIBILITIES Sourcing and Pipeline Building Source high volumes of qualified candidates through LinkedIn, Computrabajo, Encuentra24, Indeed, and other strong LATAM channels. Re-engage past applicants and silver medalists already in our talent pool. Proactively reach passive candidates through direct outreach, not just job postings. Build and maintain steady pipelines for recurring roles. Screening and Scheduling Screen resumes and applications quickly against each role's must-haves in Workable. Conduct structured first-round interviews in English. Book qualified candidates fast and keep them engaged through each step. Advance only candidates who meet the hiring bar. Stakeholder Management Partner with US-based hiring managers on role requirements and success profiles. Share regular pipeline updates and LATAM market and compensation feedback. Reporting and Optimization Track interviews booked, source effectiveness, pipeline conversion, time-to-fill, and offer acceptance. Use the data to improve sourcing channels and hiring processes. Onboarding Support Coordinate with HR and admin on documentation and onboarding for new contractors. Resides in Latin America. 3+ years of recruiting experience, ideally supporting US-based companies or clients. Proven track record hiring across LATAM markets. Fluent business-level English, spoken and written. Available Monday to Friday, 8 AM to 5 PM US Central Time (CST). Strong sourcing and headhunting skills, not just job posting. Experience managing 5 to 10 open roles at the same time. Hands-on experience with an ATS (Workable a plus) and LinkedIn and job-board sourcing. Own desktop or laptop and a reliable internet connection. High ownership; self-directed and comfort"
+  },
+  {
+   "id": "42e883daf0f3",
+   "title": "HR Recruitment Assistant Manager | Work from Home",
+   "company": "Vector Outsourcing Solutions Phils. Inc.",
+   "url": "https://weworkremotely.com/remote-jobs/vector-outsourcing-solutions-phils-inc-hr-recruitment-assistant-manager-work-from-home",
+   "source": "wwr",
+   "role": "Recruiting",
+   "location": "Asia Only",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "score": 48,
+   "why": [
+    "compliance"
+   ],
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "Headquarters: Manila, National Capital District, Philippines URL: https://www.facebook.com/VectorOutsourcingSolutionsPhil Salary: 50,000 PHP - 70,000 / monthly Job Description: Oversee overall recruitment operations and ensure timely fulfillment of manpower requirements. Coordina",
+   "desc": "Headquarters: Manila, National Capital District, Philippines URL: https://www.facebook.com/VectorOutsourcingSolutionsPhil Salary: 50,000 PHP - 70,000 / monthly Job Description: Oversee overall recruitment operations and ensure timely fulfillment of manpower requirements. Coordinate with department heads and hiring managers regarding current and future staffing needs. Establish recruitment priorities and monitor the progress of all open vacancies. Ensure proper delegation of tasks and accountability within the recruitment team. Monitor recruitment performance, productivity, and achievement of hiring targets. Review recruitment reports, hiring metrics, and vacancy updates. Identify recruitment challenges and implement solutions to improve hiring efficiency. Develop and implement effective sourcing and recruitment strategies through partnerships with schools, job fair organizers, PESO offices, and other relevant organizations. Coordinate with management regarding salary recommendations and market benchmarking. Handle escalated recruitment concerns, candidate negotiations, and hiring manager feedback. Ensure proper use and maintenance of recruitment platforms, trackers, and applicant databases. Review and improve recruitment processes, procedures, and documentation. Ensure compliance with company HR policies, recruitment procedures, and applicable labor regulations. Provide coaching, guidance, and performance evaluations to recruitment team members. Oversee and facilitate weekly HR meetings to discuss recruitment updates, manpower requirements, employee concerns, pending issues, and department priorities. Oversee and assist in handling Employee Relations matters, including employee grievances, workplace conflicts, disciplinary concerns, and other employee-related issues. Coordinate with relevant departments and management to address employee concerns and facilitate appropriate resolutions. Ensure proper documentation, monitoring, and follow-through of employee relations cases in accordance with company policies and labor regulations. Report recruitment progress, hiring challenges, team performance, employee relations concerns, and recommendations to the Chief People Officer/HR Manager. Ensure that action items and concerns raised during HR meetings are properly monitored and addressed. Follow team and/or client's proper procedures, policies, and methodologies as instructed. Perform other related duties as necessary or assigned. Minimum Qualifications: BPO Heal"
   },
   {
    "id": "8acef54c66ee",
