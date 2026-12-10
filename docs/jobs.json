@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:05+00:00",
+ "updated": "2026-12-10T22:49+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -72,6 +72,56 @@
    "flags": [],
    "snippet": "Headquarters: Remote - United Kingdom Join the company that\u2019s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world\u2019s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition",
    "desc": "Headquarters: Remote - United Kingdom Join the company that\u2019s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world\u2019s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what\u2019s next. We\u2019re one of the fastest\u2011growing private companies and a leading player in a massive, fast\u2011moving market. With a global workforce, we\u2019re remote\u2011first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd. Why You\u2019ll Love This Role As a core member of Cribl\u2019s global People Operations team, the International People Operations Analyst, Benefits oversees the administration and coordination of benefits and leave programs throughout EMEA and APAC, while offering targeted support for US and Canadian benefit plans. Reporting to the Director of International People Operations, this role serves as the internal subject matter expert on international benefits\u2014owning program administration, supporting renewals and roadmap delivery, and ensuring employees across all regions have access to competitive, compliant benefits delivered smoothly. A strong command of benefits technology and AI tooling is central to how this role operates. We\u2019re looking for someone who actively uses AI and modern benefits tech to automate routine tasks, improve documentation quality, and scale benefits delivery as Cribl grows. As An Active Member Of Our Team, You Will\u2026 Regional Benefits & Leave Delivery: Oversee global benefits and statutory leave administration across EMEA and APAC, ensuring accurate, timely delivery and strict alignment with local labor and compliance requirements. Strategic Execution & Renewals: Partner with the Director of International People Operations and the US Benefits Manager to execute roadmap initiatives, including new plan implementations, open enrollment/annual renewals, and ongoing plan optimization. Employee Escalations & Experience: Serve as the primary point of contact for complex benefits inquiries and escalations, delivering prompt, empathetic, and accurate resolutions. Vendor & Broker Management: Cultivate strong partnerships with local vendor"
+  },
+  {
+   "id": "d624f65035d7",
+   "title": "GTM Recruiter",
+   "company": "Roboflow",
+   "url": "https://jobicy.com/jobs/168337-gtm-recruiter-2",
+   "source": "jobicy",
+   "role": "Recruiting",
+   "location": "USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 68,
+   "why": [
+    "flexible schedule",
+    "remote-first",
+    "mission",
+    "full-cycle",
+    "individual contributor"
+   ],
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We\u2019re building the tools, community, and resources needed to make the world programmable with artificial intell",
+   "desc": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We\u2019re building the tools, community, and resources needed to make the world programmable with artificial intelligence. Roboflow simplifies building and using computer vision models. Today, over 1M+ developers, including those from half the Fortune 100, use Roboflow\u2019s machine learning open source and hosted tools. That includes counting cells to accelerate cancer research, improving construction site safety, digitizing floor plans, preserving coral reef populations, guiding drone flight, and much more. Our team is small relative to our impact, and we believe our user success is our success (not the inverse). A team member summarized: \u201cRoboflow is a company full of giant brains and tiny egos.\u201d We find software has a multiplier effect on all roles (not only product and engineering), so Roboflow employs developers across the company in design, sales, customer support, marketing, and beyond. We\u2019re supported by great customers and investors, having raised over $63 million from Google Ventures, Y Combinator, Craft Ventures, Sam Altman, Lachy Groom, and other leading software investors. What We\u2019re Looking For Primarily, you like to make great things with passionate colleagues. You are someone who likes to own outcomes, not only inputs. You\u2019re motivated by having responsibility and accountability. You\u2019re eager to do the work, big and small. You\u2019re energized by building relationships, spotting great talent early, and connecting people with missions that matter. You know what \u201cgreat\u201d looks like in go-to-market functions\u2014from Account Executives and Customer Success Managers to Growth Marketers and Partnerships leads\u2014and can tailor your approach to each. You\u2019re motivated by the question, \u201cHow can I improve this?\u201d and have a track record of building scalable recruiting systems and candidate experiences. We are less concerned with the number of years you've spent recruiting than with the impact you've had. You believe exceptional hiring is one of the highest-leverage activities inside a company. You enjoy acting as a partner to leaders, helping shape teams, calibrate talent, and make better hiring decisions\u2014not simply filling open roles. What You\u2019ll Do As a GTM Recruiter, you\u2019ll own hiring for Roboflow\u2019s go-to-market functions\u2014Sales, Customer Success, Marketing, Partnerships, and other revenue-driving tea"
+  },
+  {
+   "id": "49afc51698f7",
+   "title": "Recruiter, Sales (AMER)",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8869149002",
+   "source": "greenhouse:gitlab",
+   "role": "Recruiting",
+   "location": "Remote, United States",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 66,
+   "why": [
+    "remote-first",
+    "mission",
+    "compliance",
+    "full-cycle",
+    "individual contributor"
+   ],
+   "flags": [],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a GTM Recruiter you'll help GitLab build the go-to-market teams that drive our growth. In this individual contributor role, you'll partner with leaders across Sales, Marketing, Customer Success, Professional Services, Field Operations, Enablement and Ecosystems and own searches from intake through close. You'll build inclusive pipelines and use data and market insight to guide hiring decisions, while growing into a trusted talent advisor. What you'll do Manage full-cycle searches for Account Executives, Solutions Architects, Customer Success, Sales Development, and Sales Operations, delivering against agreed recruiting goals and key metrics with accurate, timely documentation in Greenhouse. Lead intake and kickoff conversations to align hiring teams on role scope, territory or segment, quota and ramp expectations, interview plans, and timelines, with senior team guidance as needed. Partner with hiring teams on structured, equitable interviews with clear competencies and actionable feedback; challenge assumptions and escalate risks or blockers early. Use talent-market research, compensation and on-"
   },
   {
    "id": "c40f9a4fc76f",
@@ -241,28 +291,6 @@
    "desc": "Shape the Future of AI At Labelbox, we're building the critical infrastructure that powers breakthrough AI models at leading research labs and enterprises. Since 2018, we've been pioneering data-centric approaches that are fundamental to AI development, and our work becomes even more essential as AI capabilities expand exponentially. About Labelbox We're the only company offering three integrated solutions for frontier AI development: Enterprise Platform & Tools : Advanced annotation tools, workflow automation, and quality control systems that enable teams to produce high-quality training data at scale Frontier Data Labeling Service : Specialized data labeling through Alignerr, leveraging subject matter experts for next-generation AI models Expert Marketplace : Connecting AI teams with highly skilled annotators and domain experts for flexible scaling Why Join Us High-Impact Environment : We operate like an early-stage startup, focusing on impact over process. You'll take on expanded responsibilities quickly, with career growth directly tied to your contributions. Technical Excellence : Work at the cutting edge of AI development, collaborating with industry leaders and shaping the future of artificial intelligence. Innovation at Speed : We celebrate those who take ownership, move fast, and deliver impact. Our environment rewards high agency and rapid execution. Continuous Growth : Every role requires continuous learning and evolution. You'll be surrounded by curious minds solving complex problems at the frontier of AI. Clear Ownership : You'll know exactly what you're responsible for and have the autonomy to execute. We empower people to drive results through clear ownership and metrics. Organization: Labelbox / Alignerr Type: Independent Contractor Location: Fully remote: Open to recruiters based in Latin America, Mexico, Europe, and beyond Commitment: Flexible: you own your calendar About the role What if your recruiting expertise could help connect the world's leading experts to some of today's most advanced technology initiatives? Labelbox powers Alignerr, a network of world-class subject matter experts who contribute their expertise to help develop, evaluate, and improve cutting-edge AI systems. We're looking for driven outbound recruiters to identify and engage highly specialized professionals for our highest-priority projects. Your mission is to find exceptional domain experts (PhDs, researchers, academics, and senior industry practitioners) in field"
   },
   {
-   "id": "1e9328d111f1",
-   "title": "HR Compliance & Workday HCM Consultant",
-   "company": "TCWGlobal",
-   "url": "https://weworkremotely.com/remote-jobs/tcwglobal-hr-compliance-workday-hcm-consultant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "role": "HRIS",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-10",
-   "score": 60,
-   "why": [
-    "workday",
-    "multi-state",
-    "compliance"
-   ],
-   "flags": [],
-   "snippet": "Headquarters: Austin, Texas Job Description Job Description HR Compliance & Workday HCM Consultant \\n Location: Remote \u2013 United States \\n Compensation: Estimated $60\u2013$80/hour, depending on experience and final project scope \\n Contract Duration: 3-6 month W2 Assignment \\n Hours p",
-   "desc": "Headquarters: Austin, Texas Job Description Job Description HR Compliance & Workday HCM Consultant \\n Location: Remote \u2013 United States \\n Compensation: Estimated $60\u2013$80/hour, depending on experience and final project scope \\n Contract Duration: 3-6 month W2 Assignment \\n Hours per Week: 40 \\n Start Date: ASAP \\n \\n About the Opportunity \\n Our client, a leading global SaaS company specializing in product analytics and AI-powered technology, is seeking an experienced HR Compliance & Workday HCM Consultant to lead the implementation of a standardized, multi-state U.S. wage and pay notice process. \\n This consultant will partner closely with Employment Counsel, HRIS, Recruiting, and People Operations to validate state-specific compliance requirements and translate those requirements into scalable, automated Workday workflows. \\n The organization has approximately 800\u2013900 employees and has completed an initial assessment of wage notice requirements across 16 states. The consultant will be responsible for taking this initiative from preliminary review through configuration, testing, implementation, and operational handoff. \\n The ideal candidate brings a unique combination of multi-state employment compliance expertise, hands-on Workday HCM configuration experience, and the ability to independently drive a compliance-focused implementation project. \\n \ufeff \\n Key Responsibilities \\n HR Compliance & Regulatory Requirements \\n \\n Review and validate state-specific wage and pay notice requirements in partnership with Employment Counsel. \\n Resolve outstanding compliance questions across 16 U.S. states. \\n Finalize required state-specific forms, standardized pay notice letters, and supporting documentation. \\n Determine when signed offer letters can satisfy applicable wage notice requirements, subject to counsel's approval. \\n Establish compliant processes for new-hire pay notices and compensation change notifications. \\n Develop a sustainable process for monitoring and incorporating future state legislative changes. \\n \\n Workday HCM Configuration & Implementation \\n \\n Partner with the HRIS team to design, configure, and implement automated pay notice workflows within Workday HCM. \\n Configure business processes and conditional routing based on employee work state and exempt/non-exempt classification. \\n Develop document templates and automated document generation processes. \\n Configure employee acknowledgment tasks that capture employee names, dates, timestamps, "
-  },
-  {
    "id": "488a6918cc22",
    "title": "Global Benefits Specialist",
    "company": "Tailscale",
@@ -283,6 +311,28 @@
    "flags": [],
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% o",
    "desc": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role We're looking for a Benefits Specialist to help deliver a thoughtful, reliable and high-quality benefits experience for Tailscale employees as our workforce continues to grow globally. This role will support the day-to-day administration of our benefits programs, including employee questions, enrollments and changes, leave administration support, retirement programs, vendor coordination and recurring benefits processes. You'll work closely with the broader People team and our external partners to make sure employees receive accurate and timely support, our benefits data and processes remain clean, and our programs operate smoothly. This is a great role for someone who enjoys benefits administration, employee support and operational problem-solving, and who wants to build deeper expertise in global benefits over time. Key Responsibilities Benefits Administration & Employee Support Support day-to-day administration of employee benefits programs across the locations where Tailscale operates Serve as a first point of contact for routine employee benefits questions and help employees navigate available programs and resources Process and coordinate benefits enrollments, qualifying life events, terminations and other employee changes Research and resolve routine eligibility, enrollment and coverage issues with benefits vendors and partners Escalate complex or sensitive benefits matters to the appropriate People team member Maintain accurate employee benefits information across systems and vendor platforms Leave & Retirement Administration Support the administration of emplo"
+  },
+  {
+   "id": "393f4be6d59f",
+   "title": "CX Business Recruiter",
+   "company": "Gusto, Inc.",
+   "url": "https://weworkremotely.com/remote-jobs/gusto-inc-cx-business-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "role": "Recruiting",
+   "location": "Anywhere in the World",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 59,
+   "why": [
+    "fully remote",
+    "mission",
+    "full-cycle"
+   ],
+   "flags": [],
+   "snippet": "Headquarters: Atlanta, GA - Remote; Scottsdale, AZ - Hybrid About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff \u2014 payroll, health insurance, 401(k)s, and HR \u2014 so owners can focus on their craft and their customers. With teams in D",
+   "desc": "Headquarters: Atlanta, GA - Remote; Scottsdale, AZ - Hybrid About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff \u2014 payroll, health insurance, 401(k)s, and HR \u2014 so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) \u2014 because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy . AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process. About the Role: The Customer Experience recruiting team hires the frontline of Gusto's Customer Experience organization: the advocates, specialists, and coordinators who directly support the small businesses we serve. This is high-volume, high-stakes recruiting. Sprints have fixed hire targets and compressed timelines, and conversion funnels shift the moment a job profile is rescoped or a business need changes. As a CX Business Recruiter, you'll own CX hiring sprints from start to finish. You'll partner with Hiring Managers to turn a headcount target into a working plan: reverse-engineering conversion rates against a fixed hire number, mapping realistic start dates against a firm two-week notice-to-start minimum, and designing batch or rolling interview cadences that get candidates through the process quickly while still providing a high-touch candidate experience. You'll work across multiple concurrent sprints, and you'll flag when the data says the plan needs to change. About the Team: The People team partners with leaders to build and develop Gusto's workforce. Within it, Recruiting develops and researches prospective talent, acts as a strategic partner to hiring managers, and defines, executes, and communicates search strategies. The CX recruiting team applies that craft at volume, supporting the teams that care for our customers. Here\u2019s what you\u2019ll do day-to-day: Own full-cycle recruiting for CX hiring sprints: high-volume hourly and IC roles across teams like Benefits Care, Payroll & Tax Supp"
   },
   {
    "id": "023a338cf227",
@@ -439,48 +489,6 @@
    "desc": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortune 500, and many of the largest banks to make it easy for people to connect their financial accounts to the apps and services they want to use. Plaid\u2019s network covers 12,000 financial institutions across the US, Canada, UK and Europe. Founded in 2013, the company is headquartered in San Francisco with offices in New York, Seattle, Washington D.C., Raleigh, London, and Amsterdam. About the team Plaid\u2019s EPD Recruiting team builds the talent foundation that powers our mission to unlock financial freedom for everyone. We cover technical recruiting across Engineering, Product, Design, Data, and Security. Within that, our team owns Product and Design recruiting. We are responsible for delivering world-class talent through pragmatic, data-informed, and principle-aligned recruiting practices that help Plaid scale with intention. About the role We are hiring a Product Recruiter to support Plaid\u2019s growing Product organization. Product Managers at Plaid are builders, thinkers, and connectors who shape how millions of people experience financial freedom \u2014 and this role is key to bringing that talent in. As a senior, full-cycle recruiter, you will partner closely with Product and Engineering leaders to drive recruiting efforts from sourcing through close. You will own searches end to end, manage pipelines, guide hiring teams, and provide data-driven insights that help leaders make smarter hiring decisions. You will act as a trusted advisor to your stakeholders while championing a candidate-first experience that reflects Plaid\u2019s values at every touchpoint. This is a high-impact, high-visibility opportunity where your work will directly influence how Plaid builds its product organization and scales to meet ambitious goals. Responsibilities Own full-cycle recruiting for Product Management roles (PM to Sr. PM) from sourcing and outreach through final rounds and offer close. Partner directly with Product and Engineering leaders to define role requirements, design interview processes, and drive hiring strategies. Build and manage strong candidate pipelines using c"
   },
   {
-   "id": "dc433292d3d4",
-   "title": "Senior Recruiter",
-   "company": "Valdera",
-   "url": "https://jobicy.com/jobs/166451-senior-recruiter-3",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 56,
-   "why": [
-    "mission",
-    "full-cycle"
-   ],
-   "flags": [],
-   "snippet": "About Us Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you\u2019re looking at right now, and even the concrete sidewalk under your feet. That\u2019s a $6T industry . Most of i",
-   "desc": "About Us Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you\u2019re looking at right now, and even the concrete sidewalk under your feet. That\u2019s a $6T industry . Most of it still runs on spreadsheets, phone calls, and trade shows. Valdera is the leading AI platform for chemicals and raw materials . Our agents help procurement teams find savings, reduce supply risk, and source from qualified suppliers. We also help suppliers find and win the right customers. We work with some of the largest manufacturers in the world, including market leaders in pharma, personal care, beauty, and industrials. Many of them spend $1B to $10B each on raw materials. They rely on Valdera as their source of truth and to run big workflows end to end. Index Ventures led our $15M Series A, and we\u2019re growing fast. Join us, and let\u2019s shape the future of manufacturing together. What's Exciting? Hiring is our top goal for 2027 . Hiring drives our next stage of growth. You'll get significant time with founders, top-tier AI recruiting tools, and a sizable budget. Career growth. You'll report directly to a founder and build the recruiting function from the ground up with their support. Incentive comp. Unlike most startup recruiting roles, this one includes incentive comp. The upside is strong enough to bring top agency recruiters back in-house. Top talent attracts top talent . Candidates meet our exceptional team and want to work with them. New hires often tell us they joined because of the people they met. Our leaders recruit with you. Leaders and employees source, sell, and hold a high bar in every interview loop. Big untapped networks. Our founders, team, and investors have deep networks that need to be tapped. You'll turn those warm relationships into high-quality pipeline instead of relying on cold outreach alone. Competitive offers. Our offers win. We benchmark them at the top quartile of the market for our stage. If you want to join a fast-growing vertical AI company with a defensible product, a phenomenal culture, and real upside for recruiters, we'd love to meet you. Role Description We're hiring our first Recruiter to grow the team that takes Valdera to its next stage. Every hire shapes our culture. That makes this one of the most important roles at the company. You'll partner with the founders and with leaders across engineering, product, sales, and operations. You'll kno"
-  },
-  {
-   "id": "e4d7d83a8c87",
-   "title": "Recruiter",
-   "company": "Valdera",
-   "url": "https://jobicy.com/jobs/166447-recruiter-4",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 56,
-   "why": [
-    "mission",
-    "full-cycle"
-   ],
-   "flags": [],
-   "snippet": "About Us Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you\u2019re looking at right now, and even the concrete sidewalk under your feet. That\u2019s a $6T industry . Most of i",
-   "desc": "About Us Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you\u2019re looking at right now, and even the concrete sidewalk under your feet. That\u2019s a $6T industry . Most of it still runs on spreadsheets, phone calls, and trade shows. Valdera is the leading AI platform for chemicals and raw materials . Our agents help procurement teams find savings, reduce supply risk, and source from qualified suppliers. We also help suppliers find and win the right customers. We work with some of the largest manufacturers in the world, including market leaders in pharma, personal care, beauty, and industrials. Many of them spend $1B to $10B each on raw materials. They rely on Valdera as their source of truth and to run big workflows end to end. Index Ventures led our $15M Series A, and we\u2019re growing fast. Join us, and let\u2019s shape the future of manufacturing together. What's Exciting Hiring is our top goal for 2027. Hiring drives our next stage of growth. You'll get significant time with founders, top-tier AI recruiting tools, and a sizable budget. Top talent attracts top talent. Candidates meet our exceptional team and want to work with them. New hires often tell us they joined because of the people they met. Our leaders recruit with you. Leaders and employees source, sell, and hold a high bar in every interview loop. Big untapped networks. Our founders, team, and investors have deep networks that need to be tapped. You'll turn those warm relationships into high-quality pipeline instead of relying on cold outreach alone. Competitive comp. Our offers win. We benchmark them at the top quartile of the market for our stage. Career growth. You'll report directly to a founder and build the recruiting function from the ground up with their support. Role Description We're hiring our first Recruiter to grow the team that takes Valdera to its next stage. Every hire shapes our culture. That makes this one of the most important roles at the company. You'll partner with the founders and with leaders across engineering, product, sales, and operations. You'll know where we're headed and who we need to get there. Then you'll find those people and close them. Sourcing is the heart of the job. You'll build a deep top of funnel and use AI to reach great people before they start looking. Role Responsibilities Build & convert the top of funnel. Sourcing is a top priority. Build a deep pip"
-  },
-  {
    "id": "1e076564fffe",
    "title": "Recruiting Coordinator",
    "company": "Doma Technology LLC",
@@ -521,30 +529,6 @@
    "flags": [],
    "snippet": "Headquarters: SF, NYC, CHI, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and acceler",
    "desc": "Headquarters: SF, NYC, CHI, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. To help support that mission, in August we announced that Stripe had agreed to acquire OpenRouter, a leading AI model gateway and routing platform. While that acquisition is under regulatory review and has not yet closed, our intent is that this role will support the OpenRouter team following the closing of the acquisition. About the team OpenRouter helps developers and businesses access and use a broad range of AI models through a unified platform. This role sits at the intersection of OpenRouter and Stripe, supporting hiring across Tech, GTM, and Core teams. You\u2019ll serve as a bridge between the 2 organizations, bringing Stripe\u2019s recruiting standards, talent networks, and resources to OpenRouter while protecting its speed and minimizing operational overhead. You\u2019ll align to Tech, GTM, or Core, but you won\u2019t be dedicated to a single job profile within that function. For example, a GTM Recruiter may support Sales, Solutions Architecture, Marketing, or other GTM roles as priorities shift. The same model applies across Tech and Core. What you\u2019ll do Own full-cycle recruiting for your aligned function, moving across job profiles based on business priority, from intake and market mapping through offer acceptance and onboarding handoff. You\u2019ll combine direct execution with consultative partnership, working closely with hiring managers to clarify needs, advise on talent markets, build and engage qualified pipelines, and move candidates through structured, timely processes. You\u2019ll operate with startup speed while leveraging Stripe\u2019s infrastructure and reach. You\u2019ll use metrics to identify risk and guide action, while keeping recruiting outcomes, not reporting or process for its own sake, at the center of the work. Responsibilities Own full-cycle recruiting across the full range of roles within your aligned function, Tech, GTM, or Core, moving between job profiles as business priorities shift Build qualified and in"
-  },
-  {
-   "id": "52d6f99a7ffe",
-   "title": "Executive Recruiter",
-   "company": "Sezzle",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-executive-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "role": "Recruiting",
-   "location": "Anywhere in the World",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-05",
-   "score": 55,
-   "why": [
-    "fully remote",
-    "mission",
-    "full-cycle"
-   ],
-   "flags": [
-    "fast-paced"
-   ],
-   "snippet": "Headquarters: Mexico, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more a",
-   "desc": "Headquarters: Mexico, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We\u2019re not just transforming payments; we\u2019re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we\u2019re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you\u2019re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! About the Role: We are seeking a talented and motivated Executive Recruiter who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As Sezzle's Executive Recruiter, you will be responsible for leading senior-level talent acquisition across the organization, with a sharp focus on the Banking, FinTech, and Technology sectors. You will serve as a strategic partner to leadership, driving full-cycle executive searches for C-suite roles and board of directors appointments. This fully remote position requires a seasoned recruitment professional who excels at identifying, engaging, and placing top-tier executive and board-level talent across Latin American and global markets. To move forward in the process, please attach your CV in English. CVs submitted in other languages will not be taken into consideration. What You'll Do: Manage full-cycle executive searches for C-suite roles (CEO, CFO, CTO, COO, CRO, CISO, and similar) and board of directors appointments. Develop and execute customized search strategies for each engagement, leveraging research, market intelligence, and a robust professional network. Serve as a trusted advisor to senior leadership, board committees, and hiring managers on market trends, compensation benchmarking, organizational design, and succession planning. Build and maintain a pipeline of high-caliber executive and board-level candidates within the Banking, FinTech, and Technology ecosystems. Cul"
   },
   {
    "id": "26d62c16af0d",
@@ -896,6 +880,24 @@
    ],
    "snippet": "Headquarters: Dubai, United Arab Emirates; EMEA; Remote Roles - EMEA About the Opportunity Our recruiting team is a core strategic driver of OKX's success. We build the foundation of our future by hiring extraordinary talent who share our mission of building an inclusive future o",
    "desc": "Headquarters: Dubai, United Arab Emirates; EMEA; Remote Roles - EMEA About the Opportunity Our recruiting team is a core strategic driver of OKX's success. We build the foundation of our future by hiring extraordinary talent who share our mission of building an inclusive future of finance. We are looking for a Senior Talent Acquisition Manager to partner with our core business teams as we expand our footprint across EMEA and globally. In this role, you will act as a strategic talent partner and operational leader\u2014building and cultivating executive and specialized talent pipelines, navigating nuanced regional markets, and optimizing end-to-end recruitment delivery. You will have the opportunity to architect hiring processes from scratch, drive proactive sourcing strategies prioritizing diversity, and help shape the next evolution of OKX. This role reports to the Head of Talent Acquisition. What You\u2019ll Be Doing Strategic Talent Leadership: Define, design, and lead end-to-end talent acquisition strategies across corporate governance, legal, compliance, risk, and operational business functions as organizational priorities scale. Proactive Sourcing & Pipeline Architecture: Build and execute targeted sourcing campaigns to engage and close high-caliber passive talent across global and EMEA talent hubs. Regional Market Navigation: Navigate complex EMEA hiring dynamics, proactively managing regional notice periods, candidate expectations, and competitive talent pools to maintain velocity and operational efficiency. Talent Intelligence & Advisory: Conduct competitor mapping and gather market intelligence across fintech, traditional banking, and crypto to advise leadership on talent trends, salary benchmarks, and organizational design. Employer Value Proposition: Articulate OKX\u2019s vision to bridge traditional corporate and financial services talent into Web3 and decentralized finance. Complex Negotiations & Closing: Direct senior-level offer formulations, equity/token incentive structuring, and complex negotiations, partnering closely with People Operations for seamless onboarding. Hiring Manager Coaching & Governance: Act as an expert advisor, upskilling hiring managers and interview panels on structured assessment frameworks, interview best practices, and high-touch candidate experience. What We Look For In You Experience: 6+ years of full-lifecycle talent acquisition experience within a fast-paced corporate environment, high-growth fintech/financial services firm, "
+  },
+  {
+   "id": "fbc7bc9e56e9",
+   "title": "Senior Program Manager, Talent Acquisition Strategy",
+   "company": "Dropbox",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-program-manager-talent-acquisition-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "wwr",
+   "role": "Recruiting",
+   "location": "Anywhere in the World",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "score": 50,
+   "why": [],
+   "flags": [],
+   "snippet": "Headquarters: Remote - US: Select locations Role Description Dropbox is rethinking how we hire as AI changes the work people do and how they demonstrate their capabilities. We\u2019re looking for a Senior Program Manager to own the strategy, roadmap, and delivery for hiring manager, i",
+   "desc": "Headquarters: Remote - US: Select locations Role Description Dropbox is rethinking how we hire as AI changes the work people do and how they demonstrate their capabilities. We\u2019re looking for a Senior Program Manager to own the strategy, roadmap, and delivery for hiring manager, interviewer, and Bar Raiser e xcellence and experience. Reporting directly to the Director of Talent Acquisition Strategy and Operations, you\u2019ll build a strong, shared hiring culture across Dropbox . You\u2019ll de fine what excellent hiring looks like in practice and help our hiring stakeholders work toward common goals, understand their responsibilities, and make well-supported decisions. You\u2019ll also design an experience that makes hiring clear, rewarding, and easy to navigate, with useful tools, thoughtful support, and respect for people\u2019s tim e. This role requires both strategic depth and hands-on execution. You\u2019ll turn ambiguous problems into clear recommendations, earn credibility with executives, and drive consequential decisions across the business. You\u2019ll also personally develop solutions, run pilots, work through implementation challenges, and carry changes through to sustained adoption and measurable results. Responsibilities Set the strategy and roadmap. Build a connected approach to hiring manager, interviewer, and Bar Raiser effectiveness. Use stakeholder research, hiring data, and business priorities to identify opportunities, make tradeoffs, and determine what to improve, simplify, or stop. Build a strong, shared hiring culture. Align hiring managers, interviewers, Bar Raisers, and recruiting partners around our hiring standards and shared responsibility for hiring well. Establish practices that encourage preparation, thoughtful evaluation, productive challenge, and accountability. Help stakeholders understand how their individual contributions fit together to strengthen hiring decisions and candidate experience. Influence executives and drive decisions. Bring senior leaders clear diagnoses, recommendations, and investment choices. Challenge assumptions constructively, resolve competing priorities, and secure the commitments needed to move work forward. Lead the Bar Raiser program. Own program design, selection and readiness, calibration, governance, and effectiveness. Make expectations and approved decision rights clear, evaluate how the program influences hiring decisions, and recommend changes based on evidence. Strengthen interviewer effectiveness. Improve preparation"
   },
   {
    "id": "a4fa33be2adc",
