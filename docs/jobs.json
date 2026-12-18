@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:26+00:00",
+ "updated": "2026-12-18T12:49+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -49,31 +49,6 @@
   }
  },
  "jobs": [
-  {
-   "id": "ce10d260a12a",
-   "title": "People Systems & Payroll Analyst",
-   "company": "Carrot",
-   "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
-   "source": "jobicy",
-   "role": "HRIS",
-   "location": "Anywhere",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "score": 70,
-   "why": [
-    "mission",
-    "adp",
-    "workday",
-    "multistate",
-    "compliance",
-    "full-cycle"
-   ],
-   "flags": [],
-   "snippet": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member\u2019s life. More than a thousand multinational employers, health plans, and health ",
-   "desc": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member\u2019s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries \u2013 from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets \u2014 including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review \u2014 as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com . The Opportunity \ud83d\ude80 Carrot's People team is building a way of working where systems, automation, and AI carry the repetitive load so our people can focus on work that needs judgment. As our People Systems & Payroll Analyst, you will be the architect behind that shift, owning the infrastructure, reporting, and workflows that keep the employee experience accurate and efficient across a growing global workforce. Day to day, you will lead our Rippling HRIS implementation, one of the most significant systems projects on the People roadmap, from configuration and data migration through rollout. You will design workflow automation across People systems, introduce AI tools for repetitive People Operations tasks, and build the reporting leaders rely on. You will also run multistate and international payroll in our current systems (ADP Workforce Now, with Deel for employer-of-record) and carry it onto Rippling as the platform comes online. This role is for someone who would rather be the systems architect who happens to run payroll well than a payroll processor who dabbles in systems. You will shape the tools, standards, and habits that define how the People team operates for years to come. What You\u2019ll Own \ud83d\udcbc In this role, you will: Lead the Rippling HRIS implementation end-to-end, partnering with the Sr. Director, People Operations on system configuration, data migration, and rollout. Design, bu"
-  },
   {
    "id": "49afc51698f7",
    "title": "Recruiter, Sales (AMER)",
@@ -262,29 +237,6 @@
    ],
    "snippet": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a da",
    "desc": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB\u2019s data-driven solutions enable customers to modernize legacy systems and break data silos while leveraging enterprise-grade open source technologies. EDB delivers the confidence of up to 99.999% high availability with mission critical capabilities built in such as security, compliance controls, and observability. For more information, visit www.enterprisedb.com This role is a 12-month contract opportunity. About EnterpriseDB EnterpriseDB (EDB) is a leading provider of enterprise-grade PostgreSQL solutions, helping organizations modernize their data infrastructure, accelerate digital transformation, and leverage the power of open-source innovation. EDB enables enterprises to confidently deploy, manage, and scale PostgreSQL across mission-critical environments. Role Overview We are looking for an experienced and proactive Senior Talent Acquisition Specialist \u2013 US to drive end-to-end recruitment across our US markets, with a primary focus on Go-To-Market (GTM), Sales, and Commercial hiring. The role will partner closely with US sales leaders and business stakeholders to attract and hire high-caliber talent across multiple US regions and metro markets. Key Responsibilities End-to-End Recruitment \u2022 Own the full recruitment lifecycle for GTM and commercial positions across the US. \u2022 Recruit for roles including Enterprise Account Executives, Strategic Account Managers, Regional Sales Directors, Area Vice Presidents, Partner/Channel Sales, Pre-Sales, Sales Operations, Customer Success, and other GTM functions. \u2022 Manage multiple requisitions across diverse US regions, ensuring timely and quality hiring. \u2022 Drive candidate engagement, interview management, offer negotiations, and successful closures. Strategic Sourcing & Market Mapping \u2022 Develop targeted sourcing strategies to identify high-performing enterprise sales talent. \u2022 Build talent pipelines across database, cloud, cybersecurity, infrastructure, and SaaS organizations. \u2022 Condu"
-  },
-  {
-   "id": "f3e4c44362e1",
-   "title": "Learner, People Operations",
-   "company": "Chomps",
-   "url": "https://jobicy.com/jobs/168479-learner-people-operations",
-   "source": "jobicy",
-   "role": "HR generalist",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "score": 61,
-   "why": [
-    "part time",
-    "part-time",
-    "mission",
-    "compliance"
-   ],
-   "flags": [],
-   "snippet": "Who We Are Chomps is America\u2019s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Ch",
-   "desc": "Who We Are Chomps is America\u2019s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick delivers 10+ grams of high-quality protein without sugar, hormones, soy, dairy, artificial preservatives, artificial nitrates, or MSG. Seasoned with a blend of flavorful herbs and spices, Chomps provides a nutritious protein snack for the whole family. As a minority-owned, family-operated, and B Corporation-certified business, Chomps prioritizes thoughtful sourcing and recently earned the non\u2013ultra-processed food certification through the non-GMO project. Discover a new standard in snacking at www.chomps.com . Traits of a Chompian If you\u2019ve been called nimble, resourceful, and persistent, then you might just be a Chompian. You\u2019re a team player who\u2019s self-motivated and action-oriented. You\u2019re committed to delivering efficiency and accuracy, and you happen to be great at proactive cross-functional communication. You\u2019re a critical thinker and a natural problem solver who enjoys details, research, and data. You take initiative and complete ownership of everything you do, and you\u2019ll go the extra mile for your team, consumers, and audience. You\u2019re hungry to learn with a passion to grow and improve every day. You also take a keen interest in health, fitness, and nutrition. Sound like you? Then we want to meat you. *We are accepting applications through 12/18/26, 5pm CT. Due to the number of applications we receive, we are unable to accept any applications outside of this time frame or from any other source. We will be sending out updates starting the week of 12/28/26* The Chomps Learner Program Join the Chomps Learner Program to embark on a journey of growth and exploration in a new field or to gain valuable post-schooling experience. Our program is designed to foster your development, drive innovation within Chomps, and potentially pave the way for full-time employment if the fit is right. We prioritize your growth, learning, and empowerment to help you discover the type of permanent role that aligns with your interests and aspirations. If you're beyond recent graduation but still eager to explore new opportunities, we encourage you to apply and join us on this exciting learning journey. What You Will Do The Learner, People Operations is an early-career role that supports"
   },
   {
    "id": "1e9328d111f1",
@@ -504,48 +456,24 @@
    "desc": "Headquarters: SF, NYC, CHI, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. To help support that mission, in August we announced that Stripe had agreed to acquire OpenRouter, a leading AI model gateway and routing platform. While that acquisition is under regulatory review and has not yet closed, our intent is that this role will support the OpenRouter team following the closing of the acquisition. About the team OpenRouter helps developers and businesses access and use a broad range of AI models through a unified platform. This role sits at the intersection of OpenRouter and Stripe, supporting hiring across Tech, GTM, and Core teams. You\u2019ll serve as a bridge between the 2 organizations, bringing Stripe\u2019s recruiting standards, talent networks, and resources to OpenRouter while protecting its speed and minimizing operational overhead. You\u2019ll align to Tech, GTM, or Core, but you won\u2019t be dedicated to a single job profile within that function. For example, a GTM Recruiter may support Sales, Solutions Architecture, Marketing, or other GTM roles as priorities shift. The same model applies across Tech and Core. What you\u2019ll do Own full-cycle recruiting for your aligned function, moving across job profiles based on business priority, from intake and market mapping through offer acceptance and onboarding handoff. You\u2019ll combine direct execution with consultative partnership, working closely with hiring managers to clarify needs, advise on talent markets, build and engage qualified pipelines, and move candidates through structured, timely processes. You\u2019ll operate with startup speed while leveraging Stripe\u2019s infrastructure and reach. You\u2019ll use metrics to identify risk and guide action, while keeping recruiting outcomes, not reporting or process for its own sake, at the center of the work. Responsibilities Own full-cycle recruiting across the full range of roles within your aligned function, Tech, GTM, or Core, moving between job profiles as business priorities shift Build qualified and in"
   },
   {
-   "id": "83f545699cd9",
-   "title": "Learner, Talent Acquisition",
-   "company": "Chomps",
-   "url": "https://jobicy.com/jobs/168482-learner-talent-acquisition",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
+   "id": "c40b95b2f58d",
+   "title": "Virtual Benefits Specialist",
+   "company": "Rowan Agencies",
+   "url": "https://weworkremotely.com/remote-jobs/rowan-agencies-virtual-benefits-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "wwr",
+   "role": "Leave and benefits",
+   "location": "USA Only",
    "restricted": false,
    "pay": "",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "score": 55,
-   "why": [
-    "part time",
-    "part-time",
-    "mission"
-   ],
-   "flags": [
-    "fast-paced"
-   ],
-   "snippet": "Who We Are Chomps is America\u2019s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Ch",
-   "desc": "Who We Are Chomps is America\u2019s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick delivers 10+ grams of high-quality protein without sugar, hormones, soy, dairy, artificial preservatives, artificial nitrates, or MSG. Seasoned with a blend of flavorful herbs and spices, Chomps provides a nutritious protein snack for the whole family. As a minority-owned, family-operated, and B Corporation-certified business, Chomps prioritizes thoughtful sourcing and recently earned the non\u2013ultra-processed food certification through the non-GMO project. Discover a new standard in snacking at www.chomps.com . Traits of a Chompian If you\u2019ve been called nimble, resourceful, and persistent, then you might just be a Chompian. You\u2019re a team player who\u2019s self-motivated and action-oriented. You\u2019re committed to delivering efficiency and accuracy, and you happen to be great at proactive cross-functional communication. You\u2019re a critical thinker and a natural problem solver who enjoys details, research, and data. You take initiative and complete ownership of everything you do, and you\u2019ll go the extra mile for your team, consumers, and audience. You\u2019re hungry to learn with a passion to grow and improve every day. You also take a keen interest in health, fitness, and nutrition. Sound like you? Then we want to meat you. *We are accepting applications through 12/18/26, 5pm CT. Due to the number of applications we receive, we are unable to accept any applications outside of this time frame or from any other source. We will be sending out updates starting the week of 12/28/26* The Chomps Learner Program Join the Chomps Learner Program to embark on a journey of growth and exploration in a new field or to gain valuable post-schooling experience. Our program is designed to foster your development, drive innovation within Chomps, and potentially pave the way for full-time employment if the fit is right. We prioritize your growth, learning, and empowerment to help you discover the type of permanent role that aligns with your interests and aspirations. If you're beyond recent graduation but still eager to explore new opportunities, we encourage you to apply and join us on this exciting learning journey. What You Will Do As the Talent Acquisition Learner, you will play a key role in suppo"
-  },
-  {
-   "id": "d069d6de5db0",
-   "title": "Senior Talent Acquisition Partner",
-   "company": "Acceleration Partners",
-   "url": "https://jobicy.com/jobs/168548-senior-talent-acquisition-partner",
-   "source": "jobicy",
-   "role": "Recruiting",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-12",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
    "score": 53,
    "why": [
-    "full-cycle"
+    "mission"
    ],
    "flags": [],
-   "snippet": "LOCATION: The Senior Talent Acquisition Partner is a remote, work from home position , as are all positions at Acceleration Partners (a structure central to our culture and our vision to change the work/life paradigm). Some travel is required, for client meetings or other interna",
-   "desc": "LOCATION: The Senior Talent Acquisition Partner is a remote, work from home position , as are all positions at Acceleration Partners (a structure central to our culture and our vision to change the work/life paradigm). Some travel is required, for client meetings or other internal meetings, conferences, etc. THE ROLE: Acceleration Partners is looking for a true talent partner: someone with a genuine, vested interest in identifying the best possible candidates for our hiring managers, saving them time and creating real efficiency in their day. You'll conduct thoughtful, consultative job intake with hiring managers so you deeply understand the role, the team, and what \u201cgreat\u201d actually looks like - then use that understanding to go find the best talent in the market. You'll source proactively with LinkedIn Recruiter to reach passive candidates, not simply work through inbound applications. You'll filter talent through screening to arrive at a tight, high-conviction slate of top candidates. You'll have a genuine stake in the outcome of every search and a seat at the table in the hiring decision, not just a hand in the process. You'll own talent acquisition end to end for Acceleration Partners. You'll report to a Senior Director who sets the vision and strategy, but day to day this is your function to run. This is a high-volume, in-house corporate recruiting role that is both strategic and tactical, and it is global in scope: you won't only be recruiting for roles in the US, but for roles across Europe and, at times, Asia (many of which come with language fluency requirements). You'll be running multiple searches and conducting multiple candidate interviews every day, on an ongoing basis and you genuinely enjoy that rhythm rather than seeing it as something to get past. At the same time, when you're not actively recruiting, you'll be looking for ways to make the function better: building interviewer training for hiring managers, designing better interview processes, creating scorecards and standardized question templates, and finding creative ways to use AI to remove friction from the process (job description drafting, interview design, and other time-consuming tasks). We expect you to leverage AI for efficiency behind the scenes, and at the same time, candidates should feel a high-touch, human experience from first outreach through offer. At Acceleration Partners, we have three core values that we apply to everything we do: Own It, Embrace Relationships, and E"
+   "snippet": "Headquarters: Chicago, Illinois Job Description Job Description Virtual Benefits Specialist \u2013 Remote, Paid Training Rowan Agencies, an agency of Globe Life Liberty National Division (protecting families since 1900, NYSE: GL), is hiring Virtual Benefits Specialists. You'll meet cl",
+   "desc": "Headquarters: Chicago, Illinois Job Description Job Description Virtual Benefits Specialist \u2013 Remote, Paid Training Rowan Agencies, an agency of Globe Life Liberty National Division (protecting families since 1900, NYSE: GL), is hiring Virtual Benefits Specialists. You'll meet clients by video and phone and help them choose life and supplemental health coverage. What you get - 100% virtual: work from home - Full video training: scripts, shadowing, daily coaching - Guidance through licensing and the state exam - Renewal commissions, contests and incentive trips - A promotion path from Agent to Agency Owner, based on performance What you need - No experience; we train you - A laptop and reliable internet - Willingness to get licensed (not needed to apply) - Coachable, driven, wants to help families Pay: Commission only. What you earn depends on your own results, and results vary. To apply: https://weworkremotely.com/remote-jobs/rowan-agencies-virtual-benefits-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
   {
    "id": "39290220ba9e",
@@ -698,29 +626,6 @@
    ],
    "snippet": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and fami",
    "desc": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) CNBC Disruptor 50 List (2022, 2023, 2024) Fortune Best Workplaces for Millennials (2024) Fortune Best Workplaces in Health Care (2024) Fast Company Most Innovative Companies (2020, 2023) Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024) About the Role: We\u2019re seeking an experienced Contract Senior Recruiter for a 6-month contract to support full-cycle recruiting across multiple business functions, with a focus on high-velocity, non-technical hiring. You\u2019ll partner closely with hiring managers to move searches forward efficiently, build strong talent pipelines, and deliver a great candidate experience. You\u2019ll also take on more complex searches as needed, using hands-on, creative sourcing strategies to find talent in competitive or hard-to-reach markets. What You\u2019ll Do: Lead full-cycle recruiting across functions such as Finance, Growth, Sales, and G&A managing multiple searches simultaneously in a fast-paced, high-velocity environment. Partner with hiring managers to understand business needs, align on role requirements, and develop effec"
-  },
-  {
-   "id": "c1339efed16f",
-   "title": "Recruiter",
-   "company": "Elation Health",
-   "url": "https://weworkremotely.com/remote-jobs/elation-health-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "role": "Recruiting",
-   "location": "Anywhere in the World",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-05",
-   "score": 52,
-   "why": [
-    "mission",
-    "full-cycle"
-   ],
-   "flags": [
-    "fast-paced"
-   ],
-   "snippet": "Headquarters: US - Remote Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we've been focused on building a delightful world-class experience that empowers physicians to deliver phenom",
-   "desc": "Headquarters: US - Remote Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we've been focused on building a delightful world-class experience that empowers physicians to deliver phenomenal care to patients. We are a series C startup with the largest network of independent primary care practitioners for clients. The Recruiting team is looking for a passionate and detail-oriented Recruiter to help grow teams across Elation Health. This is a fantastic opportunity to build a strong foundation in full-cycle recruiting while working alongside experienced recruiters on our Talent team. If you're eager to learn the craft of recruiting, love connecting with people, and want to help build something meaningful in healthcare technology, this may be the right opportunity for you! Responsibilities Support full-cycle recruiting across a variety of teams and roles company-wide, from job posting through offer Source and screen candidates through job boards, LinkedIn, Juicebox, referrals, and other creative channels, using AI-powered sourcing tools to identify and engage talent more efficiently Leverage AI tools to streamline resume screening, candidate research, and outreach personalization, while applying good judgment to ensure fairness and accuracy Schedule and coordinate interviews across multiple stakeholders, ensuring a smooth and timely process for candidates and hiring teams alike Help create a fabulous candidate experience by communicating clearly, warmly, and promptly at every touchpoint Keep our applicant tracking system meticulously updated in real time, ensuring accurate candidate status and pipeline data Partner with hiring managers and senior recruiters to understand role requirements and target candidate profiles across departments Be an ambassador of Elation Health's mission and core values throughout the candidate journey Track recruiting metrics and pipeline data, using AI-powered dashboards or reporting tools where available to flag trends or bottlenecks to the team Stay current on emerging AI recruiting tools and best practices, and help evaluate new technologies that could improve our hiring process Take on special projects to improve recruiting processes and candidate experience as you grow in the role Partner across both Talent Acquisition and Human Resources, leveraging periods between active hiring cycles to contribute to core HR programs, retention str"
   },
   {
    "id": "a777c3ea8ea5",
