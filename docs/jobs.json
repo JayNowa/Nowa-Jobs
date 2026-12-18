@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:49+00:00",
+ "updated": "2026-12-18T22:00+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -50,6 +50,29 @@
  },
  "jobs": [
   {
+   "id": "2f0845d80ef3",
+   "title": "Manager, Sales Recruiting (AMER)",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922862002",
+   "source": "greenhouse:gitlab",
+   "role": "Recruiting",
+   "location": "Remote, United States",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-18",
+   "first_seen": "2026-11-04",
+   "score": 66,
+   "why": [
+    "async",
+    "asynchronous",
+    "remote-first",
+    "compliance"
+   ],
+   "flags": [],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As Manager, Sales Recruiting (Americas), you'll lead recruiting for Sales across the Americas, partnering with regional Sales leaders to hire the quota-carrying and go-to-market talent that supports GitLab's revenue growth. You'll develop a team of recruiters, build hiring strategies for different Sales functions and segments, and create repeatable processes that balance speed, quality, and candidate experience. You'll also stay close to the work by recruiting for senior and specialized Sales roles when needed. What you\u2019ll do Lead and develop the recruiting team supporting Sales across the Americas, using coaching, feedback, and clear development plans to build capability and accountability. Design recruiting strategies, structured interviews, and hiring frameworks that scale across the AMER market. Partner with Sales leaders to define talent needs, share market insights across the United States, Canada, and Latin America, and guide hiring decisions and trade-offs. Plan recruiting capacity against headcount and quota-capacity goals, balancing hiring speed, quality, and time to ramp. Embed diversity, "
+  },
+  {
    "id": "49afc51698f7",
    "title": "Recruiter, Sales (AMER)",
    "company": "gitlab",
@@ -59,7 +82,7 @@
    "location": "Remote, United States",
    "restricted": false,
    "pay": "",
-   "posted": "2026-12-11",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-10",
    "score": 66,
    "why": [
@@ -83,7 +106,7 @@
    "location": "Remote, United States",
    "restricted": false,
    "pay": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-18",
    "first_seen": "2026-12-02",
    "score": 66,
    "why": [
@@ -98,53 +121,6 @@
    "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Technical Recruiter, Product, you\u2019ll help build the product organization behind GitLab\u2019s platform for software development, security, and operations. In this individual contributor role, you\u2019ll partner with leaders across Product, Design, and Engineering and own complex product searches from intake through offer acceptance. You\u2019ll use recruiting data and market research to guide hiring decisions, reach candidates from a range of backgrounds, and advise senior leaders on hiring strategy. What you\u2019ll do Own full-cycle searches for Product Managers at multiple levels, including Senior and Principal Product Managers, as well as Group Managers of Product, Directors of Product, and leaders in Product Design and user experience. Track progress against agreed recruiting goals and keep records accurate and up to date in Greenhouse. Lead intake and kickoff conversations with Product leaders to agree on role scope, product strategy, team context, interview plans, and timelines. Challenge expectations constructively when they don\u2019t match what you\u2019re seeing in the market. Design structured, equitable "
   },
   {
-   "id": "0a6783d239cb",
-   "title": "Senior Recruiter, Security",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002",
-   "source": "greenhouse:gitlab",
-   "role": "Recruiting",
-   "location": "Remote, United States",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02",
-   "score": 66,
-   "why": [
-    "remote-first",
-    "mission",
-    "compliance",
-    "full-cycle",
-    "individual contributor"
-   ],
-   "flags": [],
-   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
-   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Technical Recruiter, Security, you\u2019ll help GitLab build the teams that protect our DevSecOps platform, our customers, and our company. In this individual contributor role, you\u2019ll partner with leaders across Security and Engineering and own our most complex and specialized security searches from intake through offer close. You\u2019ll use recruiting data and market research to advise senior leaders on hiring decisions and reach candidates from a range of backgrounds in a competitive market. At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world. What you\u2019ll do Own full-cycle searches across application, product, and cloud security; security operations and incident response; security research and threat intelligence; governance, risk, and compliance; and security leadership. Track progress against agreed recruiting goals and keep Greenhouse records accurate and up to date. Lead intake conversations with Security leaders to agree on role scope, technical requirements, team context, interview plans, and timelines. Explain tradeoffs an"
-  },
-  {
-   "id": "2f0845d80ef3",
-   "title": "Manager, Sales Recruiting (AMER)",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922862002",
-   "source": "greenhouse:gitlab",
-   "role": "Recruiting",
-   "location": "Remote, United States",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-04",
-   "score": 66,
-   "why": [
-    "async",
-    "asynchronous",
-    "remote-first",
-    "compliance"
-   ],
-   "flags": [],
-   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
-   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As Manager, Sales Recruiting (Americas), you'll lead recruiting for Sales across the Americas, partnering with regional Sales leaders to hire the quota-carrying and go-to-market talent that supports GitLab's revenue growth. You'll develop a team of recruiters, build hiring strategies for different Sales functions and segments, and create repeatable processes that balance speed, quality, and candidate experience. You'll also stay close to the work by recruiting for senior and specialized Sales roles when needed. What you\u2019ll do Lead and develop the recruiting team supporting Sales across the Americas, using coaching, feedback, and clear development plans to build capability and accountability. Design recruiting strategies, structured interviews, and hiring frameworks that scale across the AMER market. Partner with Sales leaders to define talent needs, share market insights across the United States, Canada, and Latin America, and guide hiring decisions and trade-offs. Plan recruiting capacity against headcount and quota-capacity goals, balancing hiring speed, quality, and time to ramp. Embed diversity, "
-  },
-  {
    "id": "36b0568e7867",
    "title": "Senior Recruiter, Public Sector GTM",
    "company": "gitlab",
@@ -154,7 +130,7 @@
    "location": "Remote, United States",
    "restricted": false,
    "pay": "",
-   "posted": "2026-11-19",
+   "posted": "2026-12-18",
    "first_seen": "2026-11-19",
    "score": 66,
    "why": [
@@ -167,6 +143,30 @@
    "flags": [],
    "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
    "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Recruiter, Public Sector GTM, you'll build the go-to-market (GTM) teams that drive GitLab's growth across U.S. federal, state, local, and education customers. In this senior individual contributor role, you'll partner with Public Sector leaders across Sales, Solutions Architecture, Customer Success, Professional Services, Field Operations, and Enablement, owning searches from intake through close. You'll build inclusive pipelines, use data and market insight to guide hiring decisions, and act as a trusted talent advisor to Public Sector leadership. What you\u2019ll do Manage full-cycle searches for Public Sector Account Executives, Solutions Architects, Customer Success, Professional Services, and Sales Operations roles. Deliver against agreed recruiting goals and key metrics, with accurate, timely documentation in Greenhouse. Lead intake conversations to align hiring teams on role scope, segment, territory, quota and ramp expectations, citizenship and clearance requirements, interview plans, and timelines. Support Federal Civilian, Department of Defense, Intelligence Community, and State, Loc"
+  },
+  {
+   "id": "0a6783d239cb",
+   "title": "Senior Recruiter, Security",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002",
+   "source": "greenhouse:gitlab",
+   "role": "Recruiting",
+   "location": "Remote, United States",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-02",
+   "score": 66,
+   "why": [
+    "remote-first",
+    "mission",
+    "compliance",
+    "full-cycle",
+    "individual contributor"
+   ],
+   "flags": [],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Senior Technical Recruiter, Security, you\u2019ll help GitLab build the teams that protect our DevSecOps platform, our customers, and our company. In this individual contributor role, you\u2019ll partner with leaders across Security and Engineering and own our most complex and specialized security searches from intake through offer close. You\u2019ll use recruiting data and market research to advise senior leaders on hiring decisions and reach candidates from a range of backgrounds in a competitive market. At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world. What you\u2019ll do Own full-cycle searches across application, product, and cloud security; security operations and incident response; security research and threat intelligence; governance, risk, and compliance; and security leadership. Track progress against agreed recruiting goals and keep Greenhouse records accurate and up to date. Lead intake conversations with Security leaders to agree on role scope, technical requirements, team context, interview plans, and timelines. Explain tradeoffs an"
   },
   {
    "id": "93633bd02fd0",
@@ -516,6 +516,26 @@
    "desc": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since 2019, Mercury has been rebuilding banking* for the way modern companies work. We combine thoughtful design with strong engineering to offer checking and savings accounts, cards, payments, credit, treasury and the analytics that tie it all together. Everything we build comes from one belief: finance should be carefully crafted, fast and transparent, and it should stay out of the way so founders can get back to building. That belief only holds up if the right people are building it. Hiring is one of the most important ways we shape Mercury\u2019s future. In this role, you\u2019ll directly influence the teams building our products and the experience of our customers. As a Senior Technical Recruiter, you\u2019ll own a focused set of searches across Engineering and Data from kickoff to close and partner closely with hiring managers along the way. *Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. What you\u2019ll do: Own full-cycle recruiting for engineering and data roles, from kick-off to close Build and maintain strong, healthy pipelines across multiple roles simultaneously Source candidates proactively and creatively to engage top technical talent Develop a deep understanding of Mercury\u2019s products, engineering challenges, and team needs Be a strategic partner to hiring managers and interviewers, and guide them to make the best decisions on candidates Actively think of ways to improve and scale our recruiting processes Own offer strategy and closing for your searches Deliver a candidate experience that's thoughtful and transparent from first touch to final decision You should have: 3+ years of experience as a technical recruiter supporting engineering or data teams Strong sourcing skills that go beyond LinkedIn Recruiter Deep curiosity about the products and teams you support, and a strong understanding of how the roles you hire for drive impact Strong instincts for AI in recruiting: you experiment with it, verify its output, and know when a human touch matters most Strong alignment with Mercury\u2019s values and ability to represent them authentically to candidates and your teammates Enjoy building diverse, inclusive, and high-performing teams, and lead with deep empathy, kindness, and care for the work you do Have a strong sense of urgency and ownership for the work you do, and be w"
   },
   {
+   "id": "d73742603a8c",
+   "title": "Global Benefits Manager",
+   "company": "Zip",
+   "url": "https://jobicy.com/jobs/169769-global-benefits-manager",
+   "source": "jobicy",
+   "role": "Leave and benefits",
+   "location": "USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "score": 52,
+   "why": [
+    "compliance"
+   ],
+   "flags": [],
+   "snippet": "About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before",
+   "desc": "About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world\u2019s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they\u2019ve saved over $8 billion and processed over $500 billion in spend. Zip\u2019s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role We're hiring a Global Benefits Manager! You'll report to our Head of People Operations & Total Rewards and run our global benefits programs, owning the strategy as well as the day to day. This is a strategic role that stays hands-on where it counts. You'll set the direction for our benefits programs, keep them running smoothly, make them easy for employees to understand and use, and build an AI-native benefits function that scales as Zip grows internationally. What you'll do Own Zip's global benefits strategy and philosophy, and the health, retirement, leave and wellbeing programs that deliver it. Help shape our global benefits strategy: drive recommendations on what we offer in each country, backed by market data and cost modeling. Build the playbook for competitive, locally compliant benefits in every new country, and lead each launch with EOR partners and local brokers. Own broker, carrier and consultant relationships, and lead annual renewals, vendor RFPs and major contract negotiations. Set our compliance approach across the US and every country we operate in, and keep programs compliant with ERISA, ACA, COBRA, nondiscrimination testing and Form 5500 filings. Design how benefits administration runs at scale, from employee inquiries to claims escalations and eligibility, and handle the most sensitive cases yourself. Run open enrollment and new-hire enrollment, with clear communication that makes benefits easy to understand and use. Spearhead employee benefits education: build an ongoing program of guides, sessions and total rewar"
+  },
+  {
    "id": "77dd704c6ec6",
    "title": "Senior Recruiter",
    "company": "Tilt",
@@ -537,26 +557,6 @@
    ],
    "snippet": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. Wit",
    "desc": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products \u2014 we're creating a new credit system that backs the working, whatever they're working toward. The opportunity: Senior Recruiter As a Senior Recruiter at Tilt, you'll lead full-cycle searches roles across a fast-growing, fully remote company operating in five geos. You'll partner closely with leaders across the business \u2014 people who genuinely value great recruiting \u2014 and you'll have the opportunity and autonomy to make real impact on a global scale. TA has a strong seat at the table here, and there's plenty of interesting work ahead: growing teams, improving how we hire, and putting AI to work across the recruiting lifecycle. How you'll make an impact Own searches end to end: Run full-cycle recruiting for technical and non-technical roles \u2014 intake, strategy, sourcing, assessment, and close. Source great people: Build creative, proactive sourcing strategies that surface exceptional talent. Partner at every level: Work with our hiring leaders to understand what they need from a search, calibrating quickly, and coaching interviewers and hiring managers to make great decisions. Keep things moving: Run multiple searches at once in a fast-paced environment, keeping candidates and hiring managers informed and momentum high without sacrificing quality. Run on data: Use funnel metrics, pass-through rates, and market insight to spot what's working, set expectations, and guide decisions with evidence. Make AI your teammate: Use tools like Claude across the recruiting lifecycle \u2014 sourcing, screening prep, research, HM communication \u2014 and help set the pattern for what AI-augmented recruiting looks like at Tilt. Why you're a great fit Technical fluency: You have experience with technical roles, and you can speak credibly with engineers, data scientists, and hiring managers about the roles you're filling. Comfortable with pace: You've thrived in fast-moving, high-urgency environments and know how to juggle shifting priorities while keeping quality high. Stakeholder range: You work well with everyone from founders to first-time hiring managers \u2014 you understand what each needs from a search, and you know"
-  },
-  {
-   "id": "a3d460f89b68",
-   "title": "Global Benefits Manager",
-   "company": "Zip",
-   "url": "https://weworkremotely.com/remote-jobs/zip-global-benefits-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "wwr",
-   "role": "Leave and benefits",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-12",
-   "score": 52,
-   "why": [
-    "compliance"
-   ],
-   "flags": [],
-   "snippet": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innova",
-   "desc": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world\u2019s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they\u2019ve saved over $8 billion and processed over $500 billion in spend. Zip\u2019s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role We're hiring a Global Benefits Manager! You'll report to our Head of People Operations & Total Rewards and run our global benefits programs, owning the strategy as well as the day to day. This is a strategic role that stays hands-on where it counts. You'll set the direction for our benefits programs, keep them running smoothly, make them easy for employees to understand and use, and build an AI-native benefits function that scales as Zip grows internationally. What you'll do Own Zip's global benefits strategy and philosophy, and the health, retirement, leave and wellbeing programs that deliver it. Help shape our global benefits strategy: drive recommendations on what we offer in each country, backed by market data and cost modeling. Build the playbook for competitive, locally compliant benefits in every new country, and lead each launch with EOR partners and local brokers. Own broker, carrier and consultant relationships, and lead annual renewals, vendor RFPs and major contract negotiations. Set our compliance approach across the US and every country we operate in, and keep programs compliant with ERISA, ACA, COBRA, nondiscrimination testing and Form 5500 filings. Design how benefits administration runs at scale, from employee inquiries to claims escalations and eligibility, and handle the most sensitive cases yourself. Run open enrollment and new-hire enrollment, with clear communication that makes benefits easy to understand and use. Spearhead employee benefits education: build an ongoing program of guides"
   },
   {
    "id": "6dbdc13552fe",
