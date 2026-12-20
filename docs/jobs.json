@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:12+00:00",
+ "updated": "2026-12-20T12:21+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -49,6 +49,33 @@
   }
  },
  "jobs": [
+  {
+   "id": "1e6bdfee5467",
+   "title": "Manager, HRBP",
+   "company": "Cloudbeds",
+   "url": "https://jobicy.com/jobs/170164-manager-hrbp",
+   "source": "jobicy",
+   "role": "HR generalist",
+   "location": "Canada, Europe, USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "score": 66,
+   "why": [
+    "remote first",
+    "remote-first",
+    "mission",
+    "workday",
+    "shrm",
+    "compliance"
+   ],
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform oper",
+   "desc": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: As the Manager, HRBP, you will be a strategic partner to senior leaders and a key point of support for Cloudbeds team members across North America and Canada. In addition to serving as the HRBP for one of our global business units: Customer Success & Onboarding You will help shape organizational effectiveness, strengthen leadership capability, guide culture and team member relations, and contribute directly to our global People strategy. You will work closely with HRBPs, People Ops, Talent Acquisition, Payroll, Workday/Systems, and senior leadership at all levels \u2014 Leads, Managers, Directors, VPs, SVPs, and C-level executives. This is a highly visible, strategic role critical to a growing and complex region. In this role, you will also be responsible for managing confidential and sensitive team member information, supporting internal audits, and coordinating region-specific compliance initiatives. You will collaborate closely with cross-functional teams, leverage HR systems like Workday for data accuracy and reporting, and contribute to continuous improvement of HR processes. Given the scope and autonomy of the role, this position requires a solid understanding of regional employment practices, strong analytical skills, and the ability to work independently across time zones. Our People Team: We\u2019re a globally distributed, multicultural People Team spanning North America, Latin America, EMEA, and APAC, and that global footprint isn\u2019t just a fact, it\u2019s a strength we fully embrace. Our team brings a rich blend of perspectives, experiences, and cultural fluency that fuels everything we do, from nuanced people strategies to inclusive sy"
+  },
   {
    "id": "2f0845d80ef3",
    "title": "Manager, Sales Recruiting (AMER)",
@@ -328,6 +355,30 @@
    ],
    "snippet": "Headquarters: USA About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We\u2019re the Operations Partner trusted by 2,300+ GPs, unifying technology, d",
    "desc": "Headquarters: USA About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We\u2019re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we\u2019ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we\u2019re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we\u2019re building a company designed to shape the future of private markets for decades to come. Our culture is built for people who want to do ambitious, meaningful work alongside exceptionally talented teammates. We think like owners, move with urgency, and take pride in solving hard problems that truly matter to our clients and the future of private markets. We believe the best ideas come from open debate, deep collaboration, and diverse perspectives, which is why we believe transparency is the default and feedback makes us stronger. If you\u2019re energized by high standards, rapid growth, and the opportunity to help define a category at a pivotal moment, come join us! Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to working full-time in one of our physical offices. We invest heavily in digital-first operations, allowing our teams to collaborate effectively across 27 U.S. states, 2 Canadian Provinces, India, Luxembourg, and England. We also have physical offices in San Francisco, New York City, Mumbai and Bangalore for employees who prefer to work in an office some or all of the time. About your role People Operations at Juniper Square is moving from a behind-the-scenes function to one every employee experiences, from their first day to the programs that keep a global team connected. As the People Operations Manager, you\u2019ll help lead that shift: you\u2019ll run core employee lifecycle work, project manage our People programs and find smarter ways to run both as we scale. This is a hands-on, individual-contributor role for a People Operations generalist who thinks like an owner. You bring operational rigor and real project management skills, and you don\u2019t stop at getting the "
+  },
+  {
+   "id": "041a8158a941",
+   "title": "Manager, Global Talent Acquisition",
+   "company": "Cloudbeds",
+   "url": "https://jobicy.com/jobs/170158-manager-global-talent-acquisition-2",
+   "source": "jobicy",
+   "role": "Recruiting",
+   "location": "Canada, Europe, USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "score": 57,
+   "why": [
+    "remote first",
+    "remote-first",
+    "mission"
+   ],
+   "flags": [
+    "fast-paced"
+   ],
+   "snippet": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform oper",
+   "desc": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: As the Manager, Global Talent Acquisition, you will be responsible for defining and executing Cloudbeds\u2019 global talent acquisition strategy while elevating the quality, consistency, and effectiveness of hiring across the organization. This is far more than a traditional recruiting leadership role. You will serve as a strategic partner to executive leadership, helping shape workforce planning decisions, hiring strategies, talent market positioning, executive recruiting initiatives, hiring governance, and recruiting operations. You will lead a globally distributed Talent Acquisition team while partnering closely with leaders across Customer Success, Onboarding, GTM, Product, Engineering, Finance, and Staff & Corporate functions. This role will directly impact Cloudbeds\u2019 ability to attract exceptional talent, improve quality of hire, strengthen leadership pipelines, and support the company\u2019s next phase of growth. In this role, you will also be responsible for driving recruiting analytics, workforce planning initiatives, hiring process optimization, executive recruiting programs, and talent intelligence efforts globally. You will leverage data and market insights to influence hiring decisions, identify opportunities, and support organizational growth. Given the strategic nature of the role, this position requires strong business acumen, executive presence, operational excellence, and the ability to influence stakeholders across all levels of the organization. Our People Team: We\u2019re a globally distributed, multicultural People Team spanning NORAM, LATAM, EMEA, and APAC, and that global footprint isn\u2019t just a fact; it\u2019s a strength we ful"
   },
   {
    "id": "3fe361e27648",
