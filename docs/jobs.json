@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:57+00:00",
+ "updated": "2026-12-25T13:50+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -565,26 +565,6 @@
    "desc": "Headquarters: Chicago, Illinois Job Description Job Description Virtual Benefits Specialist \u2013 Remote, Paid Training Rowan Agencies, an agency of Globe Life Liberty National Division (protecting families since 1900, NYSE: GL), is hiring Virtual Benefits Specialists. You'll meet clients by video and phone and help them choose life and supplemental health coverage. What you get - 100% virtual: work from home - Full video training: scripts, shadowing, daily coaching - Guidance through licensing and the state exam - Renewal commissions, contests and incentive trips - A promotion path from Agent to Agency Owner, based on performance What you need - No experience; we train you - A laptop and reliable internet - Willingness to get licensed (not needed to apply) - Coachable, driven, wants to help families Pay: Commission only. What you earn depends on your own results, and results vary. To apply: https://weworkremotely.com/remote-jobs/rowan-agencies-virtual-benefits-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
   {
-   "id": "d73742603a8c",
-   "title": "Global Benefits Manager",
-   "company": "Zip",
-   "url": "https://jobicy.com/jobs/169769-global-benefits-manager",
-   "source": "jobicy",
-   "role": "Leave and benefits",
-   "location": "USA",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-18",
-   "score": 52,
-   "why": [
-    "compliance"
-   ],
-   "flags": [],
-   "snippet": "About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before",
-   "desc": "About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world\u2019s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they\u2019ve saved over $8 billion and processed over $500 billion in spend. Zip\u2019s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role We're hiring a Global Benefits Manager! You'll report to our Head of People Operations & Total Rewards and run our global benefits programs, owning the strategy as well as the day to day. This is a strategic role that stays hands-on where it counts. You'll set the direction for our benefits programs, keep them running smoothly, make them easy for employees to understand and use, and build an AI-native benefits function that scales as Zip grows internationally. What you'll do Own Zip's global benefits strategy and philosophy, and the health, retirement, leave and wellbeing programs that deliver it. Help shape our global benefits strategy: drive recommendations on what we offer in each country, backed by market data and cost modeling. Build the playbook for competitive, locally compliant benefits in every new country, and lead each launch with EOR partners and local brokers. Own broker, carrier and consultant relationships, and lead annual renewals, vendor RFPs and major contract negotiations. Set our compliance approach across the US and every country we operate in, and keep programs compliant with ERISA, ACA, COBRA, nondiscrimination testing and Form 5500 filings. Design how benefits administration runs at scale, from employee inquiries to claims escalations and eligibility, and handle the most sensitive cases yourself. Run open enrollment and new-hire enrollment, with clear communication that makes benefits easy to understand and use. Spearhead employee benefits education: build an ongoing program of guides, sessions and total rewar"
-  },
-  {
    "id": "77dd704c6ec6",
    "title": "Senior Recruiter",
    "company": "Tilt",
@@ -606,6 +586,26 @@
    ],
    "snippet": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. Wit",
    "desc": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products \u2014 we're creating a new credit system that backs the working, whatever they're working toward. The opportunity: Senior Recruiter As a Senior Recruiter at Tilt, you'll lead full-cycle searches roles across a fast-growing, fully remote company operating in five geos. You'll partner closely with leaders across the business \u2014 people who genuinely value great recruiting \u2014 and you'll have the opportunity and autonomy to make real impact on a global scale. TA has a strong seat at the table here, and there's plenty of interesting work ahead: growing teams, improving how we hire, and putting AI to work across the recruiting lifecycle. How you'll make an impact Own searches end to end: Run full-cycle recruiting for technical and non-technical roles \u2014 intake, strategy, sourcing, assessment, and close. Source great people: Build creative, proactive sourcing strategies that surface exceptional talent. Partner at every level: Work with our hiring leaders to understand what they need from a search, calibrating quickly, and coaching interviewers and hiring managers to make great decisions. Keep things moving: Run multiple searches at once in a fast-paced environment, keeping candidates and hiring managers informed and momentum high without sacrificing quality. Run on data: Use funnel metrics, pass-through rates, and market insight to spot what's working, set expectations, and guide decisions with evidence. Make AI your teammate: Use tools like Claude across the recruiting lifecycle \u2014 sourcing, screening prep, research, HM communication \u2014 and help set the pattern for what AI-augmented recruiting looks like at Tilt. Why you're a great fit Technical fluency: You have experience with technical roles, and you can speak credibly with engineers, data scientists, and hiring managers about the roles you're filling. Comfortable with pace: You've thrived in fast-moving, high-urgency environments and know how to juggle shifting priorities while keeping quality high. Stakeholder range: You work well with everyone from founders to first-time hiring managers \u2014 you understand what each needs from a search, and you know"
+  },
+  {
+   "id": "a3d460f89b68",
+   "title": "Global Benefits Manager",
+   "company": "Zip",
+   "url": "https://weworkremotely.com/remote-jobs/zip-global-benefits-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "wwr",
+   "role": "Leave and benefits",
+   "location": "USA Only",
+   "restricted": false,
+   "pay": "",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-25",
+   "score": 52,
+   "why": [
+    "compliance"
+   ],
+   "flags": [],
+   "snippet": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innova",
+   "desc": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world\u2019s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they\u2019ve saved over $8 billion and processed over $500 billion in spend. Zip\u2019s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role We're hiring a Global Benefits Manager! You'll report to our Head of People Operations & Total Rewards and run our global benefits programs, owning the strategy as well as the day to day. This is a strategic role that stays hands-on where it counts. You'll set the direction for our benefits programs, keep them running smoothly, make them easy for employees to understand and use, and build an AI-native benefits function that scales as Zip grows internationally. What you'll do Own Zip's global benefits strategy and philosophy, and the health, retirement, leave and wellbeing programs that deliver it. Help shape our global benefits strategy: drive recommendations on what we offer in each country, backed by market data and cost modeling. Build the playbook for competitive, locally compliant benefits in every new country, and lead each launch with EOR partners and local brokers. Own broker, carrier and consultant relationships, and lead annual renewals, vendor RFPs and major contract negotiations. Set our compliance approach across the US and every country we operate in, and keep programs compliant with ERISA, ACA, COBRA, nondiscrimination testing and Form 5500 filings. Design how benefits administration runs at scale, from employee inquiries to claims escalations and eligibility, and handle the most sensitive cases yourself. Run open enrollment and new-hire enrollment, with clear communication that makes benefits easy to understand and use. Spearhead employee benefits education: build an ongoing program of guides"
   },
   {
    "id": "6dbdc13552fe",
