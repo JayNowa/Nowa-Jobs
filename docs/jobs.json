@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:23+00:00",
+ "updated": "2027-01-02T18:26+00:00",
  "failed_sources": [],
  "scoring": {
   "positive": {
@@ -260,6 +260,48 @@
    "desc": "Headquarters: Lithuania URL: https://www.mailerlite.com/company-values MailerLite is one of the fastest-growing email marketing services. We help more than 1 million businesses around the world stay in touch with their customers. Today, we are a team of more than 180 dreamers, adventurers, and world travelers passionate about what we do and what we believe in. And we are ready for another talented person to join the party. We\u2019re looking for a Senior Technical Recruiter to take ownership of our hiring process from start to finish, from opening a new role to a signed offer, making sure candidates have a great experience along the way. You\u2019ll work closely with our Senior Talent Partner and hiring managers to find the people who will help us grow, bring fresh ideas, and make MailerLite an even better place to work. Why MailerLite? You'll help build amazing teams You'll find and connect with talented people who can make a real difference at MailerLite, and you'll give them a feel for what it's like to be part of MailerLite. You'll grow, develop and evolve As part of a team that's always looking for new, innovative ways to offer value to customers, you'll constantly be experimenting, learning, and trying out new things. You'll take ownership We expect you to take full responsibility and ownership of your tasks. Team leads avoid micromanaging and minimize interruptions so you can stay focused on your assignments. You\u2019ll have experts on hand Whenever you\u2019re stuck, your teammates with a wide range of expertise are ready to help you grow. They\u2019ll also be happy to learn from you! You'll pick where you work, every day We embrace the remote culture. Every day you get to choose the environment that makes you most productive. You'll have stability We value a stable workplace! MailerLite has been thriving for over 10 years and our year-over-year growth continues to increase. What you\u2019ll work with Partnering with hiring managers to better understand their needs and find the right people for their teams Leading recruitment for specialized technical roles, from individual contributors to senior and leadership positions Interviewing candidates across different roles, seniority levels and regions, evaluating both their technical and soft skills Building and executing sourcing strategies tailored to each role Guiding candidates through the recruitment process, ensuring a positive candidate experience Coordinating next steps with hiring managers and keeping the pipeline moving L"
   },
   {
+   "id": "809a3fef73da",
+   "title": "Recruiter",
+   "company": "infisical",
+   "url": "https://jobicy.com/jobs/174696-recruiter",
+   "source": "jobicy",
+   "role": "Recruiting",
+   "location": "Canada, USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "score": 56,
+   "why": [
+    "mission",
+    "full-cycle"
+   ],
+   "flags": [],
+   "snippet": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, datab",
+   "desc": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We\u2019ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face, OpenRouter, LG, and NVIDIA. Join us on a mission to make security easier for all developers \u2014 starting with secrets management. We\u2019re looking to hire exceptional talent to join us in building the open source security infrastructure stack for the AI era. About the role We\u2019re looking for a Recruiter to help us build the team behind the open source security infrastructure stack. You\u2019ll own hiring end to end, focusing on Engineering, GTM, and everything in between! You\u2019ll be working closely with our leadership to: Define role requirements, align on talent bar and present well-calibrated candidate slates. Map talent across developer tools, infrastructure, and security companies, and build pipelines of both active and passive candidates through direct outreach, referrals, and open source communities. Run a fast, rigorous interview process that keeps candidates, interviewers, and hiring managers excited. Structure and negotiate offers, guiding candidates through to close. Track funnel metrics and use them to spot issues early and improve how we hire. Use and build AI tools across sourcing, outreach, and screening to move faster without compromising candidate experience. Shape recruitment marketing and nurture campaigns that tell Infisical\u2019s story to the candidates we want to hire. Requirements 3+ years of full-cycle recruiting experience, ideally at high-growth startups. Proven success hiring in niche, competitive technical talent markets, with hires you can point to from your own outreach. Strong technical literacy: comfortable discussing infrastructure, distributed systems, and developer tooling with engineers or sales talent. Exceptional attention to detail and clear, compelling written and verbal communication. A bias toward action: able to make decisions with incomplete information, iterate quickly, and take calculated risks. Experience with Ashby. Based in the US or Canada. Nice to have Experience recruiting for developer tools, infrastructure, or security companies. Experience as an early recruiter, building recruiting processes and systems fr"
+  },
+  {
+   "id": "7311a07aaf7e",
+   "title": "Lead HRIS Analyst",
+   "company": "Hudl",
+   "url": "https://jobicy.com/jobs/174555-lead-hris-analyst",
+   "source": "jobicy",
+   "role": "HRIS",
+   "location": "USA",
+   "restricted": false,
+   "pay": "",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "score": 56,
+   "why": [
+    "workday",
+    "compliance"
+   ],
+   "flags": [],
+   "snippet": "At Hudl , we build great teams. We hire the best of the best to ensure you\u2019re working with people you can constantly learn from. You\u2019re trusted to get your work done your way while testing the limits of what\u2019s possible and what\u2019s next. We work hard to provide a culture where ever",
+   "desc": "At Hudl , we build great teams. We hire the best of the best to ensure you\u2019re working with people you can constantly learn from. You\u2019re trusted to get your work done your way while testing the limits of what\u2019s possible and what\u2019s next. We work hard to provide a culture where everyone feels supported, and our employees feel it\u2014their votes helped us become one of the Top 100 Inspiring Workplaces . We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That\u2019s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more. Ready to join us? Your Role We're hiring a Lead HRIS Analyst as a technical expert for Workday. You'll manage how the system is designed, delivered and governed, working as a peer to our HRIS Manager and partnering with People and corporate teams so our systems reflect how we work. As a Lead HRIS Analyst, you'll: Technical Workday management from end to end. You'll design, build and maintain Core HCM, Payroll, Benefits, Absence Management, Time Tracking and Security, ensuring our system matches how we work. Lead releases and changes. You'll run our biannual releases, weekly updates and patches, and the full request-to-release process, from requirements through testing and deployment. Run the HRIS Helpdesk. You'll shape how requests come in, get prioritized and get resolved, and use the metrics to show People leadership where we can improve. Keep us audit-ready. You'll run recurring controls like access reviews and segregation of duties checks, and act as the main contact for internal and external auditors. Shape the roadmap. You'll spot ways to work more efficiently, support global people policies and M&A activity, and partner with stakeholders on what we build next. Location Time spent collaborating with other Hudlies in-office will be a regular part of how you work. We're currently prioritizing applicants within commuting distance of our Headquarters in Lincoln, NE. For candidates near our HQ, you'll be expected to work more days in-office than remote, but will have the freedom to coordinate your specific in-office schedule with your team. While local candidates in Lincoln, NE are prioritized, we\u2019re open to remote applicants who reside in one of the "
+  },
+  {
    "id": "9ace9c145411",
    "title": "HR Business Partner",
    "company": "KnowBe4, Inc.",
@@ -425,26 +467,6 @@
    "flags": [],
    "snippet": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innova",
    "desc": "Headquarters: Remote - US About Zip Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world\u2019s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they\u2019ve saved over $8 billion and processed over $500 billion in spend. Zip\u2019s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role As a business recruiting team member, you will be responsible for one of the top priorities of the company -- building the team that is the lifeblood of our organization. You will be responsible for all aspects of the recruiting lifecycle from sourcing to screening to closing candidates for our sales organization. The ideal candidate is a self-starter who is able to work independently and help define and manage recruiting processes. To thrive in this role, you should love working on both volume and more complex roles, and seek out high-impact work with broad visibility across the company. You Will Partner with Zip\u2019s leadership to define hiring needs and ideal candidate profiles Source a large pipeline of high quality candidates across 3-4 high business priority roles at a given time Effectively source and attract a diverse pool of candidates Engage with a high bar of candidates, vet and screen them, and manage interviewing and hiring process from start to finish Lead compensation conversations and negotiation Do whatever it takes to close the best candidates + deliver a great interviewing experience Track recruiting metrics and performance to continuously improve the recruiting processes Qualifications 3+ years experience in full-cycle recruiting Experience hiring sales professionals Ability to influence and build strong relationship with senior leadership Fantastic written and verbal communication skills Pride yourself in being incredibly proactive and able to navigate through ambiguity Detail-oriented and "
-  },
-  {
-   "id": "c40b95b2f58d",
-   "title": "Virtual Benefits Specialist",
-   "company": "Rowan Agencies",
-   "url": "https://weworkremotely.com/remote-jobs/rowan-agencies-virtual-benefits-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "wwr",
-   "role": "Leave and benefits",
-   "location": "USA Only",
-   "restricted": false,
-   "pay": "",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-18",
-   "score": 53,
-   "why": [
-    "mission"
-   ],
-   "flags": [],
-   "snippet": "Headquarters: Chicago, Illinois Job Description Job Description Virtual Benefits Specialist \u2013 Remote, Paid Training Rowan Agencies, an agency of Globe Life Liberty National Division (protecting families since 1900, NYSE: GL), is hiring Virtual Benefits Specialists. You'll meet cl",
-   "desc": "Headquarters: Chicago, Illinois Job Description Job Description Virtual Benefits Specialist \u2013 Remote, Paid Training Rowan Agencies, an agency of Globe Life Liberty National Division (protecting families since 1900, NYSE: GL), is hiring Virtual Benefits Specialists. You'll meet clients by video and phone and help them choose life and supplemental health coverage. What you get - 100% virtual: work from home - Full video training: scripts, shadowing, daily coaching - Guidance through licensing and the state exam - Renewal commissions, contests and incentive trips - A promotion path from Agent to Agency Owner, based on performance What you need - No experience; we train you - A laptop and reliable internet - Willingness to get licensed (not needed to apply) - Coachable, driven, wants to help families Pay: Commission only. What you earn depends on your own results, and results vary. To apply: https://weworkremotely.com/remote-jobs/rowan-agencies-virtual-benefits-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   },
   {
    "id": "be0fe366def7",
